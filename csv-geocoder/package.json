@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@types/papaparse": "^5.3.14",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@emotion/react": "^11.14.0"
   }
