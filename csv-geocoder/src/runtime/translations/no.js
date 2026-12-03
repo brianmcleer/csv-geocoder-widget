@@ -169,9 +169,9 @@ System.register([], function (e) {
         shapefile: "Formfil",
         allRows: "Alle rader",
         couldNotExportValueValue2: "Kunne ikke eksportere {value}:) {value2}",
-        street: "Gate",
+        street: "Street",
         line2: "Linje 2",
-        city: "By",
+        city: "Byen",
         stateRegion: "Stat / Region",
         postalCode: "Postnummer",
         country: "Land",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokoding {toLocaleString} av {toLocaleString2}..",
         baseAddedToTheMapAs: "{base} Lagt til kartet som {title}..",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokoding ferdig. {toLocaleString} av {toLocaleString2} matchet.",
-        anErrorOccurred: "Det oppstod en feil."
+        anErrorOccurred: "En feil oppstod."
       })
     }
   }

@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokoodaus {toLocaleString} / {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Lisätty karttaan {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokoodaus valmis. {toLocaleString} / {toLocaleString2} Sovittu.",
-        anErrorOccurred: "Tapahtui virhe."
+        anErrorOccurred: "Virhe tapahtui."
       })
     }
   }

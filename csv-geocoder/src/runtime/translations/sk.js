@@ -4,7 +4,7 @@ System.register([], function (e) {
     execute: function () {
       e({
         _widgetLabel: "Geokodér adresy",
-        chooseFile: "Vyberte súbor",
+        chooseFile: "Vybrať súbor",
         mapFields: "Polia adresy mapy",
         geocode: "Geokód",
         cancel: "Zrušiť",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokódovanie {toLocaleString} z {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Pridané na mapu {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokódovanie dokončené. {toLocaleString} z {toLocaleString2} Spárované.",
-        anErrorOccurred: "Vyskytla sa chyba."
+        anErrorOccurred: "Nastala chyba."
       })
     }
   }

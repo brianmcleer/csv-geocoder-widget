@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokódování {toLocaleString} z {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Přidáno do mapy jako {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokódování dokončeno. {toLocaleString} z {toLocaleString2} se shoduje.",
-        anErrorOccurred: "Došlo k chybě."
+        anErrorOccurred: "Nastala chyba."
       })
     }
   }

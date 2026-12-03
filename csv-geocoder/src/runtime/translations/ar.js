@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-{key}",
         fieldIdHelp: "{fieldId}-مساعدة",
         none: "(none)",
-        replaceFile: "استبدال الملف",
+        replaceFile: "يحل محل الملف",
         dropAFileHere: "ألقي ملف هنا",
         csvTsvTxtXlsxXlsOds: "CSV ; TSV ; TXT ; XLSX ; XLS",
         chooseADifferentFile: "اختر ملف مختلف",
@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "Shapefile",
         allRows: "جميع الصفوف",
         couldNotExportValueValue2: "لا يمكن التصدير {value}: {value2}",
-        street: "شارع",
+        street: "الشارع",
         line2: "البند 2",
-        city: "مدينة",
+        city: "المدينة",
         stateRegion: "الدولة/الإقليم",
         postalCode: "رمز البريد",
-        country: "الدولة",
+        country: "البلد",
         showHelp: "النجدة",
         matchedTied: "متطابقة (مقيدة)",
         noMatch: "لا تطابق",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocoding {toLocaleString} of of {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} أضيفت إلى الخريطة {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "اكتمل الترميز الجغرافي {toLocaleString} of of {toLocaleString2} متطابقة",
-        anErrorOccurred: "حدث خطأ."
+        anErrorOccurred: "حدث خطأ"
       })
     }
   }

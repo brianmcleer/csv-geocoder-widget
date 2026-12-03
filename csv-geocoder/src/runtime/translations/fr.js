@@ -178,7 +178,7 @@ System.register([], function (e) {
         showHelp: "Afficher l'aide",
         matchedTied: "Correspondance (liée)",
         noMatch: "Pas de correspondance",
-        upload: "Charger",
+        upload: "Publier",
         map: "Carte",
         export: "Exporter",
         unknownError: "erreur inconnue",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Codage géographique {toLocaleString} des {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Ajouté à la carte comme {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Géocodage terminé. {toLocaleString} des {toLocaleString2} apparié.",
-        anErrorOccurred: "Une erreur s’est produite."
+        anErrorOccurred: "Une erreur s'est produite."
       })
     }
   }

@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "Csvg-m...{key}",
         fieldIdHelp: "{fieldId}- Ajutor.",
         none: "(niciuna)",
-        replaceFile: "Înlocuiți fișierul",
+        replaceFile: "Înlocuiește fișierul",
         dropAFileHere: "Aruncați un fișier aici",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLSX · XLS · ODS",
         chooseADifferentFile: "Alegeți un fișier diferit",
@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "Fișier formă",
         allRows: "Toate rândurile",
         couldNotExportValueValue2: "Nu a putut exporta {value}: {value2}",
-        street: "Stradă",
+        street: "Strada",
         line2: "Linia 2",
-        city: "Oraş",
+        city: "Oraș",
         stateRegion: "Stat / Regiune",
         postalCode: "Codul poștal",
-        country: "Țară",
+        country: "Țara",
         showHelp: "Arată ajutor",
         matchedTied: "Potrivit (legat)",
         noMatch: "Nicio potrivire.",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocodare {toLocaleString} din {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Adăugat pe hartă ca {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocoding complet. {toLocaleString} din {toLocaleString2} Potrivit.",
-        anErrorOccurred: "A survenit o eroare."
+        anErrorOccurred: "S-a produs o eroare."
       })
     }
   }

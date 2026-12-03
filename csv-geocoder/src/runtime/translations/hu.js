@@ -171,7 +171,7 @@ System.register([], function (e) {
         couldNotExportValueValue2: "Nem sikerült exportálni {value}: {value2}",
         street: "Utca",
         line2: "vonal",
-        city: "Nagyváros",
+        city: "Város",
         stateRegion: "Állam / Régió",
         postalCode: "Irányítószám",
         country: "Ország",

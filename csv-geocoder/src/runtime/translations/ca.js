@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocoding {toLocaleString} de {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} S' ha afegit al mapa com {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocoding completada. {toLocaleString} de {toLocaleString2} Coincidència.",
-        anErrorOccurred: "S'ha produït un error."
+        anErrorOccurred: "Hi ha hagut un error."
       })
     }
   }

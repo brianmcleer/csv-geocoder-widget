@@ -28,7 +28,7 @@ System.register([], function (e) {
         outlineColour: "Outline color",
         outlineWidth: "Outline genişlik",
         help: "Yardım",
-        showHelpGuide: "Show help guide",
+        showHelpGuide: "Yardım kılavuzunu göster",
         showTheQuestionMarkButtonThat: "Widget'ı açan soru işaret düğmesine göster"
       })
     }

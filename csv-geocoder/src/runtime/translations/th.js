@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "ค.ศ.{key}",
         fieldIdHelp: "{fieldId}-ช่วยด้วย",
         none: "(ไม่มี)",
-        replaceFile: "แทนที่ไฟล์",
+        replaceFile: "แทนที่แฟ้ม",
         dropAFileHere: "ทิ้งแฟ้มไว้ที่นี่",
         csvTsvTxtXlsxXlsOds: "CSVTV TSV TXT สืบค้นเมื่อ 27 December 2015.",
         chooseADifferentFile: "เลือกแฟ้มอื่น",
@@ -171,14 +171,14 @@ System.register([], function (e) {
         couldNotExportValueValue2: "ไม่สามารถส่งออกได้ {value}. {value2}",
         street: "ถนน",
         line2: "ไลน์ 2",
-        city: "เทศบาล",
+        city: "เมือง",
         stateRegion: "รัฐ / เขตการปกครอง",
         postalCode: "รหัสไปรษณีย์",
         country: "ประเทศ",
         showHelp: "แสดงวิธีใช้",
         matchedTied: "เข้าคู่ (เข้าคู่)",
         noMatch: "ไม่เข้าคู่",
-        upload: "อัพโหลด",
+        upload: "อัปโหลด",
         map: "แผนที่",
         export: "ส่งออก",
         unknownError: "ข้อผิดพลาดไม่ทราบสาเหตุ",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "การเขียนภาพ {toLocaleString} ของ {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} เพิ่มเข้ากับแผนที่เป็น {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "การยึดเหนี่ยวเสร็จสมบูรณ์ {toLocaleString} ของ {toLocaleString2} ตรงกัน",
-        anErrorOccurred: "เกิดข้อผิดพลาด."
+        anErrorOccurred: "เกิดข้อผิดพลาดขึ้น"
       })
     }
   }

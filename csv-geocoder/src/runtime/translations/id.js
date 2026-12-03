@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-{key}",
         fieldIdHelp: "{fieldId}-help",
         none: "(tidak ada)",
-        replaceFile: "Ganti file",
+        replaceFile: "Ganti berkas",
         dropAFileHere: "Jatuhkan berkas di sini",
         csvTsvTxtXlsxXlsOds: "CSV",
         chooseADifferentFile: "Pilih berkas lain",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocoding {toLocaleString} dari {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Ditambahkan ke peta sebagai {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocoding selesai. {toLocaleString} dari {toLocaleString2} cocok.",
-        anErrorOccurred: "Terjadi kesalahan."
+        anErrorOccurred: "Terjadi galat."
       })
     }
   }

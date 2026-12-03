@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Геообробка {toLocaleString} з {toLocaleString2}й",
         baseAddedToTheMapAs: "{base} Додано до карти як {title}й",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Геокодування завершено. {toLocaleString} з {toLocaleString2} збігаються.",
-        anErrorOccurred: "Сталася помилка."
+        anErrorOccurred: "Помилки."
       })
     }
   }

@@ -28,7 +28,7 @@ System.register([], function (e) {
         outlineColour: "Umrissfarbe",
         outlineWidth: "Umrissbreite",
         help: "Hilfe",
-        showHelpGuide: "Show Help Guide",
+        showHelpGuide: "Hilfeanweisungen anzeigen",
         showTheQuestionMarkButtonThat: "Zeigen Sie die Fragezeichentaste an, die das Widget-Hilfehandbuch öffnet"
       })
     }

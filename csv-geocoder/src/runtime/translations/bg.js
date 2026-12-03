@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-{key}",
         fieldIdHelp: "{fieldId}- Помощ.",
         none: "(няма)",
-        replaceFile: "Смяна на файл",
+        replaceFile: "Заместване на файл",
         dropAFileHere: "Пусни файла тук.",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLX · XLS · ODS",
         chooseADifferentFile: "Избор на различен файл",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Геокодиране {toLocaleString} на {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Добавяне към картата като {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Геокодирането завършено. {toLocaleString} на {toLocaleString2} Съвпадат.",
-        anErrorOccurred: "Възникна грешка."
+        anErrorOccurred: "Станала е грешка."
       })
     }
   }

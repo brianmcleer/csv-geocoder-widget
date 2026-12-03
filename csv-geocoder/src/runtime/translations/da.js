@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokodning {toLocaleString} af {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Tilføjet til kortet som {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokodning fuldført. {toLocaleString} af {toLocaleString2} matchede.",
-        anErrorOccurred: "Der er opstået en fejl."
+        anErrorOccurred: "Der opstod en fejl."
       })
     }
   }

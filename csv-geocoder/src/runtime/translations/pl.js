@@ -178,7 +178,7 @@ System.register([], function (e) {
         showHelp: "Pokaż pomoc",
         matchedTied: "Dopasowane (związane)",
         noMatch: "Brak dopasowania",
-        upload: "Prześlij",
+        upload: "Przekazanie",
         map: "Mapa",
         export: "Eksportuj",
         unknownError: "nieznany błąd",

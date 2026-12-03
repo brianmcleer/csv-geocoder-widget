@@ -202,14 +202,14 @@
       },
       "locales": {
         "ar": {
-          "file": "bcecf1b5b7e2",
+          "file": "372edbf07246",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -784,6 +784,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "يحل محل الملف",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "ألقي ملف هنا",
               "src": "machine",
@@ -959,10 +964,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "الشارع",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "البند 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "المدينة",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "الدولة/الإقليم",
@@ -973,6 +988,11 @@
               "t": "رمز البريد",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "البلد",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "النجدة",
@@ -1048,18 +1068,23 @@
               "t": "اكتمل الترميز الجغرافي {toLocaleString} of of {toLocaleString2} متطابقة",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "حدث خطأ",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "bg": {
-          "file": "b0e1fd8f11b3",
+          "file": "c593f3db6880",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -1634,6 +1659,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Заместване на файл",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Пусни файла тук.",
               "src": "machine",
@@ -1804,10 +1834,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Улица",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Линия 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Град",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Държава / регион",
@@ -1818,6 +1858,11 @@
               "t": "Пощенски код",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Държава",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Показване на помощ",
@@ -1893,18 +1938,23 @@
               "t": "Геокодирането завършено. {toLocaleString} на {toLocaleString2} Съвпадат.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Станала е грешка.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "bs": {
-          "file": "cfc3ae6701b4",
+          "file": "cddb563c01e2",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 169,
             "stale": 0,
             "missing": 2
           },
@@ -2469,6 +2519,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Zamijeni datoteku",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Ispusti ovdje datoteku",
               "src": "machine",
@@ -2639,10 +2694,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linija 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Grad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Stanje / Regija",
@@ -2653,6 +2718,11 @@
               "t": "Poštanski broj",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Država",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Pokaži pomoć",
@@ -2728,18 +2798,23 @@
               "t": "Geokodiranje završeno. {toLocaleString} od {toLocaleString2} podudaranje.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Dogodila se greška tokom prikazivanja pomoći.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "ca": {
-          "file": "9910893b97e0",
+          "file": "e23e59aa71e8",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -3314,6 +3389,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Substitueix el fitxer",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Deixa anar un fitxer aquí",
               "src": "machine",
@@ -3484,10 +3564,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Carrer",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Línia 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Ciutat",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Estat / Regió",
@@ -3498,6 +3588,11 @@
               "t": "Codi postal",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "País",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Mostra l' ajuda",
@@ -3573,18 +3668,23 @@
               "t": "Geocoding completada. {toLocaleString} de {toLocaleString2} Coincidència.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Hi ha hagut un error.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "cs": {
-          "file": "a4c3ec803f37",
+          "file": "9aad22ca347c",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -4159,6 +4259,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Nahradit soubor",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Zahoď ten soubor.",
               "src": "machine",
@@ -4329,10 +4434,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulice",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Řádek 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Město",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Stát / region",
@@ -4343,6 +4458,11 @@
               "t": "PSČ",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Země",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Zobrazit nápovědu",
@@ -4418,18 +4538,23 @@
               "t": "Geokódování dokončeno. {toLocaleString} z {toLocaleString2} se shoduje.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Nastala chyba.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "da": {
-          "file": "e0a9c8ea695d",
+          "file": "f8d7edd91cb1",
           "counts": {
-            "esri": 25,
-            "esri-check": 1,
+            "esri": 19,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -5004,6 +5129,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Erstat fil",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Smid en fil her",
               "src": "machine",
@@ -5179,10 +5309,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Gade",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linje 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "By",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Staten / regionen",
@@ -5193,6 +5333,11 @@
               "t": "Postnr.",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Land",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Vis hjælp",
@@ -5268,18 +5413,23 @@
               "t": "Geokodning fuldført. {toLocaleString} af {toLocaleString2} matchede.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Der opstod en fejl.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "de": {
-          "file": "99a4a13f6be0",
+          "file": "d8cc910accda",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -5854,6 +6004,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Datei ersetzen",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Eine Datei hier ablegen",
               "src": "machine",
@@ -6024,10 +6179,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Straße",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linie 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Stadt",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Staat/Region",
@@ -6038,6 +6203,11 @@
               "t": "Postleitzahl",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Land",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Show Hilfe",
@@ -6113,18 +6283,23 @@
               "t": "Geocoding vollständig. {toLocaleString} von {toLocaleString2} abgestimmt.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Es ist ein Fehler aufgetreten.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "el": {
-          "file": "9b3883921512",
+          "file": "1a6478c3c510",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -6699,6 +6874,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Αντικατάσταση αρχείου",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Πέτα ένα αρχείο εδώ.",
               "src": "machine",
@@ -6869,10 +7049,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Οδός",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Γραμμή 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Πόλη",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Κράτος/Περιφέρεια",
@@ -6883,6 +7073,11 @@
               "t": "Ταχυδρομικός κώδικας",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Χώρες",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Εμφάνιση βοήθειας",
@@ -6958,18 +7153,23 @@
               "t": "Η γεωκωδικοποίηση ολοκληρώθηκε. {toLocaleString} του {toLocaleString2} Ταιριάζουν.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Συνέβη ένα σφάλμα.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "es": {
-          "file": "5c3137c24571",
+          "file": "e10cf211dbec",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -7544,6 +7744,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Sustituir el archivo",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Suelte un archivo aquí",
               "src": "machine",
@@ -7719,10 +7924,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Línea 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Ciudad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Estado/región",
@@ -7733,6 +7948,11 @@
               "t": "Código postal",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "País",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Mostrar ayuda",
@@ -7808,18 +8028,23 @@
               "t": "Geocodificación completa. {toLocaleString} de {toLocaleString2} coinciden.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Se produjo un error.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "et": {
-          "file": "eebbd189069c",
+          "file": "c8cb3fc36972",
           "counts": {
-            "esri": 24,
-            "esri-check": 3,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -8394,6 +8619,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Asendab faili",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Viska fail siia",
               "src": "machine",
@@ -8564,10 +8794,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Rida 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "City",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Riik / piirkond",
@@ -8578,6 +8818,11 @@
               "t": "Postiindeks",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Riik",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Näita abi",
@@ -8653,18 +8898,23 @@
               "t": "Geokodeerimine lõpetatud. {toLocaleString} ühest {toLocaleString2} sobis.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Tekkis viga.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "fi": {
-          "file": "d67180210c69",
+          "file": "5d0dac7cff4f",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -9239,6 +9489,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Korvaa tiedosto",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Pudota tiedosto tähän.",
               "src": "machine",
@@ -9409,10 +9664,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Katu",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linja 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Kaupunki",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Valtio/alue",
@@ -9423,6 +9688,11 @@
               "t": "Postinro",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Maa",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Näytä ohje",
@@ -9498,18 +9768,23 @@
               "t": "Geokoodaus valmis. {toLocaleString} / {toLocaleString2} Sovittu.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Virhe tapahtui.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "fr": {
-          "file": "b5b4b2bea021",
+          "file": "728eadd0c77d",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -10084,6 +10359,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Remplacer le fichier",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Déposer un fichier ici",
               "src": "machine",
@@ -10254,10 +10534,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Rue",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Ligne 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Ville",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "État/Région",
@@ -10268,6 +10558,11 @@
               "t": "Code postal",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Pays",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Afficher l'aide",
@@ -10343,18 +10638,23 @@
               "t": "Géocodage terminé. {toLocaleString} des {toLocaleString2} apparié.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Une erreur s'est produite.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "he": {
-          "file": "18f6104ab217",
+          "file": "626401d5a578",
           "counts": {
-            "esri": 23,
+            "esri": 18,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -10929,6 +11229,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "החלפת קובץ",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "הורד קובץ כאן",
               "src": "machine",
@@ -11104,10 +11409,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "רחוב Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "קו 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "העיר City",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "מדינה / אזור",
@@ -11118,6 +11433,11 @@
               "t": "קוד דואר",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "מדינה",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "הצג עזרה",
@@ -11193,18 +11513,23 @@
               "t": "הגיאוגרף הושלם. {toLocaleString} של {toLocaleString2} מתאים.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "טעות התרחשה.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "hr": {
-          "file": "fd0e2af96cf3",
+          "file": "ba485087edd7",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 170,
             "stale": 0,
             "missing": 1
           },
@@ -11774,6 +12099,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Zamijeni datoteku",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Baci datoteku ovdje",
               "src": "machine",
@@ -11944,10 +12274,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linija 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Grad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Država / regija",
@@ -11958,6 +12298,11 @@
               "t": "Poštanski broj",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Država",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Prikaži pomoć",
@@ -12033,18 +12378,23 @@
               "t": "Geokodiranje dovršeno. {toLocaleString} od {toLocaleString2} podudaranje.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Dogodila se greška.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "hu": {
-          "file": "0df7210221d1",
+          "file": "229fe63444cd",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -12619,6 +12969,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Fájl cseréje",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Dobj ide egy fájlt.",
               "src": "machine",
@@ -12789,10 +13144,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Utca",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "vonal",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Város",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Állam / Régió",
@@ -12803,6 +13168,11 @@
               "t": "Irányítószám",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Ország",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Segítség megjelenítése",
@@ -12878,18 +13248,23 @@
               "t": "Földkódolás kész. {toLocaleString} II. {toLocaleString2} egyezés.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Hiba történt.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "id": {
-          "file": "10ae7d2e908a",
+          "file": "e410dd1f1a18",
           "counts": {
-            "esri": 24,
+            "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -13464,6 +13839,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Ganti berkas",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Jatuhkan berkas di sini",
               "src": "machine",
@@ -13644,10 +14024,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Jalan",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Baris 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Kota",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Negara / Daerah",
@@ -13658,6 +14048,11 @@
               "t": "Kode pos",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Negara",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Tampilkan bantuan",
@@ -13733,18 +14128,23 @@
               "t": "Geocoding selesai. {toLocaleString} dari {toLocaleString2} cocok.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Terjadi galat.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "it": {
-          "file": "0dac882f88b4",
+          "file": "b03f630aac86",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -14319,6 +14719,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Sostituire il file",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Getta un file qui",
               "src": "machine",
@@ -14489,10 +14894,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linea 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Città",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Stato / Regione",
@@ -14503,6 +14918,11 @@
               "t": "Codice postale",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Paese",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Mostra aiuto",
@@ -14578,18 +14998,23 @@
               "t": "Geocodifica completa. {toLocaleString} di {toLocaleString2} abbinato.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Si è verificato un errore.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "ja": {
-          "file": "1f3abf07f181",
+          "file": "f05db22fd9f6",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -15164,6 +15589,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "ファイルの置換",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "ここにファイルをドロップする",
               "src": "machine",
@@ -15334,10 +15764,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "ストリート",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "ライン2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "シティ",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "州/地域",
@@ -15348,6 +15788,11 @@
               "t": "郵便番号",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "カントリー",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "ヘルプを表示",
@@ -15423,18 +15868,23 @@
               "t": "ジオコーディングが完了しました。 {toLocaleString} インフォメーション {toLocaleString2} マッチング。",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "エラーが発生しました。",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "ko": {
-          "file": "6613781e8852",
+          "file": "e75bfdd7e7ec",
           "counts": {
-            "esri": 25,
-            "esri-check": 2,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -16009,6 +16459,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "파일 교체",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "파일 삭제",
               "src": "machine",
@@ -16179,10 +16634,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "로드 중 ...",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "라인 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "(주)",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "국가 / 지역",
@@ -16193,6 +16658,11 @@
               "t": "Postal 코드",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "이름 *",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "공지사항",
@@ -16268,18 +16738,23 @@
               "t": "Geocoding 완료. {toLocaleString} 이름 * {toLocaleString2} 이름 *",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "오류가 발생했습니다.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "lt": {
           "file": "254b282c522a",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -16854,6 +17329,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Pakeisti failą",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Mesti failą čia",
               "src": "machine",
@@ -17024,10 +17504,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Gatvė",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "2 linija",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Miestas",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Valstybė / regionas",
@@ -17038,6 +17528,11 @@
               "t": "Pašto kodas",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Šalis",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Rodyti pagalbą",
@@ -17113,18 +17608,23 @@
               "t": "Geokodavimas baigtas. {toLocaleString} iš {toLocaleString2} atitiko.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Įvyko klaida.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "lv": {
-          "file": "12082e418ce5",
+          "file": "d4919811832a",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -17699,6 +18199,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Aizvietot failu",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Iemetiet failu šeit",
               "src": "machine",
@@ -17869,10 +18374,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Iela",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "līnija",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Pilsēta",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Valsts / reģions",
@@ -17883,6 +18398,11 @@
               "t": "Pasta indekss",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Valsts",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Parādīt palīdzību",
@@ -17958,18 +18478,23 @@
               "t": "Ģeokodēšana pabeigta. {toLocaleString} skaits * {toLocaleString2} sakrita.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Gadījās kļūda.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "no": {
-          "file": "482dd4db6df1",
+          "file": "48c941e04633",
           "counts": {
-            "esri": 25,
-            "esri-check": 2,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -18544,6 +19069,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Erstatt fil",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Send en fil her",
               "src": "machine",
@@ -18714,10 +19244,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linje 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Byen",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Stat / Region",
@@ -18728,6 +19268,11 @@
               "t": "Postnummer",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Land",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Vis hjelp",
@@ -18803,18 +19348,23 @@
               "t": "Geokoding ferdig. {toLocaleString} av {toLocaleString2} matchet.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "En feil oppstod.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "nl": {
           "file": "3ccc81f9385f",
           "counts": {
-            "esri": 24,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -19389,6 +19939,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Bestand vervangen",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Een bestand hier neerzetten",
               "src": "machine",
@@ -19569,6 +20124,11 @@
               "src": "machine",
               "h": "22342f78499f"
             },
+            "city": {
+              "t": "Stad",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "stateRegion": {
               "t": "Staat/regio",
               "src": "machine",
@@ -19578,6 +20138,11 @@
               "t": "Postcode",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Land",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Hulp tonen",
@@ -19653,18 +20218,23 @@
               "t": "Geocodering voltooid. {toLocaleString} van {toLocaleString2} Gematcht.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Er is een fout opgetreden.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "pl": {
-          "file": "b9e210aaafff",
+          "file": "8dcb99a37aec",
           "counts": {
-            "esri": 24,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -20239,6 +20809,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Zastąp plik",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Rzuć tu plik",
               "src": "machine",
@@ -20414,10 +20989,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linia 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Miasto",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Państwo / region",
@@ -20428,6 +21013,11 @@
               "t": "Kod pocztowy",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Kraj",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Pokaż pomoc",
@@ -20503,18 +21093,23 @@
               "t": "Geokodowanie zakończone. {toLocaleString} z {toLocaleString2} Pasuje.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Wystąpił błąd.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "pt-br": {
-          "file": "1c099985fc64",
+          "file": "24788ac013ef",
           "counts": {
-            "esri": 25,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -21089,6 +21684,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Substituir arquivo",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Largue um arquivo aqui.",
               "src": "machine",
@@ -21259,10 +21859,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Rua.",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linha 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Cidade",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Estado / Região",
@@ -21273,6 +21883,11 @@
               "t": "Código postal.",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "País",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Mostre ajuda.",
@@ -21348,18 +21963,23 @@
               "t": "Geocodificação completa. {toLocaleString} de {toLocaleString2} Combinado.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Um erro ocorreu.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "pt-pt": {
-          "file": "1200f6868763",
+          "file": "a7e3b2171839",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -21934,6 +22554,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Substituir arquivo",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Largar um ficheiro aqui",
               "src": "machine",
@@ -22104,10 +22729,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Rua",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linha 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Cidade",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Estado / Região",
@@ -22118,6 +22753,11 @@
               "t": "Código postal",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "País",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Mostrar ajuda",
@@ -22193,18 +22833,23 @@
               "t": "Geocodificação completa. {toLocaleString} de {toLocaleString2} Combinado.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Ocorreu um erro.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "ro": {
-          "file": "a492515d7ce6",
+          "file": "f3ebfcc5fcb1",
           "counts": {
-            "esri": 24,
-            "esri-check": 2,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -22779,6 +23424,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Înlocuiește fișierul",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Aruncați un fișier aici",
               "src": "machine",
@@ -22949,10 +23599,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Strada",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linia 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Oraș",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Stat / Regiune",
@@ -22963,6 +23623,11 @@
               "t": "Codul poștal",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Țara",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Arată ajutor",
@@ -23043,18 +23708,23 @@
               "t": "Geocoding complet. {toLocaleString} din {toLocaleString2} Potrivit.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "S-a produs o eroare.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "ru": {
           "file": "4350df13dca9",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -23629,6 +24299,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Заменить файл",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Бросьте файл здесь",
               "src": "machine",
@@ -23799,10 +24474,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Улица",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Линия 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Город",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Государство / регион",
@@ -23813,6 +24498,11 @@
               "t": "Почтовый код",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Страна",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Показать помощь",
@@ -23888,18 +24578,23 @@
               "t": "Геокодирование завершено. {toLocaleString} из {toLocaleString2} совпадал.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Произошла ошибка.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "sk": {
-          "file": "e03953d729eb",
+          "file": "72ea2b73837c",
           "counts": {
-            "esri": 24,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -24474,6 +25169,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Nahradiť súbor",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Drop súbor tu",
               "src": "machine",
@@ -24644,10 +25344,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Riadok 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Mesto",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Štát / región",
@@ -24658,6 +25368,11 @@
               "t": "PSČ",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Krajina",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Zobraziť pomocníka",
@@ -24738,18 +25453,23 @@
               "t": "Geokódovanie dokončené. {toLocaleString} z {toLocaleString2} Spárované.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Nastala chyba.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "sl": {
-          "file": "e6b7ebd6ba64",
+          "file": "e2ead98f5ef4",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -25324,6 +26044,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Zamenjaj datoteko",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Tukaj odloži datoteko",
               "src": "machine",
@@ -25494,10 +26219,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Črta 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Mesto",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Država/regija",
@@ -25508,6 +26243,11 @@
               "t": "Poštna številka",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Država",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Prikaži pomoč",
@@ -25583,18 +26323,23 @@
               "t": "Geokodiranje končano. {toLocaleString} o {toLocaleString2} Ujema se.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Prišlo je do napake.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "sr": {
-          "file": "807f10360c6c",
+          "file": "edca6247414b",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 170,
             "stale": 0,
             "missing": 1
           },
@@ -26169,6 +26914,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Зам ијени фајл@ action: inmenu",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Baci fajl ovde.",
               "src": "machine",
@@ -26334,10 +27084,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Ulica.",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linija 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Grad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Država / Region",
@@ -26348,6 +27108,11 @@
               "t": "Poštanski broj",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Zemlja",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "-Pokaži pomoæ.",
@@ -26423,18 +27188,23 @@
               "t": "Geokodiranje završeno. {toLocaleString} {toLocaleString2} odgovara.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Došlo je do greške.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "sv": {
-          "file": "1638b15d41cd",
+          "file": "33d26cbe60f4",
           "counts": {
-            "esri": 24,
-            "esri-check": 2,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -27009,6 +27779,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Ersätt fil",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Släpp en fil här",
               "src": "machine",
@@ -27184,10 +27959,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Street Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Linje 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Staden City",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Stat / Region",
@@ -27198,6 +27983,11 @@
               "t": "Postkod",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Landet",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Visa hjälp",
@@ -27273,18 +28063,23 @@
               "t": "Geocoding komplett. {toLocaleString} av {toLocaleString2} matchade.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Ett fel inträffade.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "th": {
-          "file": "e13a0f34b820",
+          "file": "907cb8a44069",
           "counts": {
-            "esri": 23,
-            "esri-check": 3,
+            "esri": 19,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -27859,6 +28654,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "แทนที่แฟ้ม",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "ทิ้งแฟ้มไว้ที่นี่",
               "src": "machine",
@@ -28034,10 +28834,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "ถนน",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "ไลน์ 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "เมือง",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "รัฐ / เขตการปกครอง",
@@ -28048,6 +28858,11 @@
               "t": "รหัสไปรษณีย์",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "ประเทศ",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "แสดงวิธีใช้",
@@ -28123,18 +28938,23 @@
               "t": "การยึดเหนี่ยวเสร็จสมบูรณ์ {toLocaleString} ของ {toLocaleString2} ตรงกัน",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "เกิดข้อผิดพลาดขึ้น",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "tr": {
-          "file": "e2cd889da77d",
+          "file": "57d948eed79b",
           "counts": {
-            "esri": 25,
-            "esri-check": 2,
+            "esri": 19,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -28709,6 +29529,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Değiştir Dosya",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Burada bir dosyayı bırakın",
               "src": "machine",
@@ -28879,10 +29704,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Street Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Line 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Şehir Şehri",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Devlet / Bölge",
@@ -28893,6 +29728,11 @@
               "t": "Postal code",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Ülke Ülke Ülke Ülke Ülke",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Show help Show help Show",
@@ -28968,18 +29808,23 @@
               "t": "Geocoding tamamlandı. {toLocaleString} Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of {toLocaleString2} Eşleşti.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Bir hata oluştu.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "zh-cn": {
-          "file": "5c955cef9a0c",
+          "file": "3517ad9e58c5",
           "counts": {
-            "esri": 25,
-            "esri-check": 2,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -29554,6 +30399,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "替换文件",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "在此丢弃文件",
               "src": "machine",
@@ -29724,10 +30574,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "街道",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "2号线",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "城市",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "州/地区",
@@ -29738,6 +30598,11 @@
               "t": "邮政编码",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "国家",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "显示帮助",
@@ -29813,18 +30678,23 @@
               "t": "地理编码完成 。 {toLocaleString} 页:1 {toLocaleString2} 对应。",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "发生了错误 。",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "uk": {
-          "file": "55dce3aad069",
+          "file": "416311d05699",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -30399,6 +31269,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Замінити файл",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Запустіть файл тут",
               "src": "machine",
@@ -30569,10 +31444,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Вулиця",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Лінія 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Місто",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Стан / Регіон",
@@ -30583,6 +31468,11 @@
               "t": "Поштовий індекс",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Країна",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Допомога",
@@ -30658,18 +31548,23 @@
               "t": "Геокодування завершено. {toLocaleString} з {toLocaleString2} збігаються.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Помилки.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "vi": {
-          "file": "5d601f1bddb8",
+          "file": "2d767b922b51",
           "counts": {
-            "esri": 26,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -31244,6 +32139,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "Thay thế tập tin",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "Thả tập tin xuống đây",
               "src": "machine",
@@ -31414,10 +32314,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "Phố",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "Dòng 2",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "Thành phố",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "Trạng thái / Miền",
@@ -31428,6 +32338,11 @@
               "t": "Mã bưu điện",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "Nước",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "Hiện trợ giúp",
@@ -31503,18 +32418,23 @@
               "t": "Hoàn thành nhiệm vụ địa lý. {toLocaleString} Kho {toLocaleString2} trùng khớp.",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "Gặp lỗi.",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "zh-hk": {
-          "file": "1e65b3870773",
+          "file": "ae4e52bfe9be",
           "counts": {
-            "esri": 24,
-            "esri-check": 3,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -32089,6 +33009,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "取代文件",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "在這裡丟下檔案",
               "src": "machine",
@@ -32259,10 +33184,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "街道",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "第 2 行",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "城市",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "州/ 區",
@@ -32273,6 +33208,11 @@
               "t": "郵政代碼",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "國家",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "顯示說明",
@@ -32348,18 +33288,23 @@
               "t": "地理編碼完成 。 {toLocaleString} 四, {toLocaleString2} 匹配。",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "發生錯誤 。",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         },
         "zh-tw": {
-          "file": "1e65b3870773",
+          "file": "ae4e52bfe9be",
           "counts": {
-            "esri": 24,
-            "esri-check": 3,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -32934,6 +33879,11 @@
               "src": "machine",
               "h": "3c6b183d348f"
             },
+            "replaceFile": {
+              "t": "取代文件",
+              "src": "machine",
+              "h": "6d45b8c14d55"
+            },
             "dropAFileHere": {
               "t": "在這裡丟下檔案",
               "src": "machine",
@@ -33104,10 +34054,20 @@
               "src": "machine",
               "h": "8128c66380b7"
             },
+            "street": {
+              "t": "街道",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "line2": {
               "t": "第 2 行",
               "src": "machine",
               "h": "22342f78499f"
+            },
+            "city": {
+              "t": "城市",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "stateRegion": {
               "t": "州/ 區",
@@ -33118,6 +34078,11 @@
               "t": "郵政代碼",
               "src": "machine",
               "h": "d7432cda8e62"
+            },
+            "country": {
+              "t": "國家",
+              "src": "machine",
+              "h": "d523ebbd1014"
             },
             "showHelp": {
               "t": "顯示說明",
@@ -33193,6 +34158,11 @@
               "t": "地理編碼完成 。 {toLocaleString} 四, {toLocaleString2} 匹配。",
               "src": "machine",
               "h": "37ad723d24d9"
+            },
+            "anErrorOccurred": {
+              "t": "發生錯誤 。",
+              "src": "machine",
+              "h": "bccc6f1f5cca"
             }
           }
         }
@@ -33957,14 +34927,14 @@
           }
         },
         "de": {
-          "file": "d61e24447493",
+          "file": "bcbf3c69ea5e",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 22,
+            "machine": 21,
             "stale": 0,
             "missing": 0
           },
@@ -34073,11 +35043,6 @@
               "t": "Umrissbreite",
               "src": "machine",
               "h": "928d9acc1733"
-            },
-            "showHelpGuide": {
-              "t": "Show Help Guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             }
           }
         },
@@ -37222,14 +38187,14 @@
           }
         },
         "tr": {
-          "file": "97d0f1235b80",
+          "file": "19ba3074d193",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 22,
+            "machine": 21,
             "stale": 0,
             "missing": 0
           },
@@ -37338,11 +38303,6 @@
               "t": "Outline genişlik",
               "src": "machine",
               "h": "928d9acc1733"
-            },
-            "showHelpGuide": {
-              "t": "Show help guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             }
           }
         },

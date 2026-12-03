@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "形状ファイル",
         allRows: "すべての行",
         couldNotExportValueValue2: "輸出できません {value}: : : {value2}",
-        street: "道路",
+        street: "ストリート",
         line2: "ライン2",
-        city: "都市",
+        city: "シティ",
         stateRegion: "州/地域",
         postalCode: "郵便番号",
-        country: "国",
+        country: "カントリー",
         showHelp: "ヘルプを表示",
         matchedTied: "一致(結ばれた)",
         noMatch: "マッチなし",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "ジオコーディング {toLocaleString} インフォメーション {toLocaleString2}お問い合わせ",
         baseAddedToTheMapAs: "{base} 地図に追加 {title}お問い合わせ",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "ジオコーディングが完了しました。 {toLocaleString} インフォメーション {toLocaleString2} マッチング。",
-        anErrorOccurred: "エラーが発生しました."
+        anErrorOccurred: "エラーが発生しました。"
       })
     }
   }

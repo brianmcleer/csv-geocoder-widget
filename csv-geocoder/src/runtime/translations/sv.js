@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "Shapefile",
         allRows: "Alla rader",
         couldNotExportValueValue2: "Kunde inte exportera {value}Från: {value2}",
-        street: "Gata",
+        street: "Street Street",
         line2: "Linje 2",
-        city: "Stad",
+        city: "Staden City",
         stateRegion: "Stat / Region",
         postalCode: "Postkod",
-        country: "Land",
+        country: "Landet",
         showHelp: "Visa hjälp",
         matchedTied: "Matchad (död)",
         noMatch: "Ingen match",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocoding {toLocaleString} av {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Läggs till på kartan som {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocoding komplett. {toLocaleString} av {toLocaleString2} matchade.",
-        anErrorOccurred: "Ett fel har inträffat."
+        anErrorOccurred: "Ett fel inträffade."
       })
     }
   }

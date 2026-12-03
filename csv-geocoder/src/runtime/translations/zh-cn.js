@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "形状文件",
         allRows: "所有行",
         couldNotExportValueValue2: "无法导出 {value}编号 : {value2}",
-        street: "街区",
+        street: "街道",
         line2: "2号线",
         city: "城市",
         stateRegion: "州/地区",
         postalCode: "邮政编码",
-        country: "国家/地区",
+        country: "国家",
         showHelp: "显示帮助",
         matchedTied: "匹配( 绑定)",
         noMatch: "无匹配",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "地理编码 {toLocaleString} 页:1 {toLocaleString2}。 。 。 。",
         baseAddedToTheMapAs: "{base} 添加到地图中 {title}。 。 。 。",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "地理编码完成 。 {toLocaleString} 页:1 {toLocaleString2} 对应。",
-        anErrorOccurred: "发生错误."
+        anErrorOccurred: "发生了错误 。"
       })
     }
   }

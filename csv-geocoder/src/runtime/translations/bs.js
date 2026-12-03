@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokodiranje {toLocaleString} od {toLocaleString2}.",
         baseAddedToTheMapAs: "{base}Dodano mapi kao {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokodiranje završeno. {toLocaleString} od {toLocaleString2} podudaranje.",
-        anErrorOccurred: "Došlo je do pogreške."
+        anErrorOccurred: "Dogodila se greška tokom prikazivanja pomoći."
       })
     }
   }

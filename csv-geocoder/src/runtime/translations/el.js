@@ -174,7 +174,7 @@ System.register([], function (e) {
         city: "Πόλη",
         stateRegion: "Κράτος/Περιφέρεια",
         postalCode: "Ταχυδρομικός κώδικας",
-        country: "Χώρα",
+        country: "Χώρες",
         showHelp: "Εμφάνιση βοήθειας",
         matchedTied: "Ασορτί (δεμένο)",
         noMatch: "Κανένα ταίριασμα",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Γεωκωδικοποίηση {toLocaleString} του {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Προστέθηκε στο χάρτη ως {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Η γεωκωδικοποίηση ολοκληρώθηκε. {toLocaleString} του {toLocaleString2} Ταιριάζουν.",
-        anErrorOccurred: "Παρουσιάστηκε σφάλμα."
+        anErrorOccurred: "Συνέβη ένα σφάλμα."
       })
     }
   }

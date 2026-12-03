@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "Csvg-m-{key}",
         fieldIdHelp: "{fieldId}- Socorro!",
         none: "(Nenhuma)",
-        replaceFile: "Substitua o arquivo",
+        replaceFile: "Substituir arquivo",
         dropAFileHere: "Largue um arquivo aqui.",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLSX · XLS · ODS",
         chooseADifferentFile: "Escolha um arquivo diferente.",
@@ -169,7 +169,7 @@ System.register([], function (e) {
         shapefile: "Arquivo de forma",
         allRows: "Todas as fileiras",
         couldNotExportValueValue2: "Não foi possível exportar {value}: {value2}",
-        street: "Rua",
+        street: "Rua.",
         line2: "Linha 2",
         city: "Cidade",
         stateRegion: "Estado / Região",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocodificação {toLocaleString} de {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Adicionado ao mapa como {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocodificação completa. {toLocaleString} de {toLocaleString2} Combinado.",
-        anErrorOccurred: "Ocorreu um erro."
+        anErrorOccurred: "Um erro ocorreu."
       })
     }
   }

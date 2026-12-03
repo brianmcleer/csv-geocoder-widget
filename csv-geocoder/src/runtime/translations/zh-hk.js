@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "我...{key}",
         fieldIdHelp: "{fieldId}-救命",
         none: "(無)",
-        replaceFile: "取代檔案",
+        replaceFile: "取代文件",
         dropAFileHere: "在這裡丟下檔案",
         csvTsvTxtXlsxXlsOds: "CSV ─ TSV ─ TXT ─ XLSX ─ XLS ─ ODS",
         chooseADifferentFile: "選擇不同的檔案",
@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "元件",
         allRows: "所有行",
         couldNotExportValueValue2: "無法匯出 {value}: {value2}",
-        street: "街道圖",
+        street: "街道",
         line2: "第 2 行",
-        city: "市",
+        city: "城市",
         stateRegion: "州/ 區",
         postalCode: "郵政代碼",
-        country: "國家/地區",
+        country: "國家",
         showHelp: "顯示說明",
         matchedTied: "匹配( tied)",
         noMatch: "不匹配",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "地理编码 {toLocaleString} 四, {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} 新增到地圖 {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "地理編碼完成 。 {toLocaleString} 四, {toLocaleString2} 匹配。",
-        anErrorOccurred: "發生錯誤."
+        anErrorOccurred: "發生錯誤 。"
       })
     }
   }

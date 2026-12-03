@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-의{key}",
         fieldIdHelp: "{fieldId}- 도움말",
         none: "(없음)",
-        replaceFile: "파일 바꾸기",
+        replaceFile: "파일 교체",
         dropAFileHere: "파일 삭제",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLSX · XLS · ODS",
         chooseADifferentFile: "다른 파일을 선택하십시오.",
@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "회사 소개",
         allRows: "모든 행",
         couldNotExportValueValue2: "수출할 수 없습니다 {value}:: {value2}",
-        street: "도로",
+        street: "로드 중 ...",
         line2: "라인 2",
-        city: "시",
+        city: "(주)",
         stateRegion: "국가 / 지역",
         postalCode: "Postal 코드",
-        country: "국가",
+        country: "이름 *",
         showHelp: "공지사항",
         matchedTied: "일치 (tied)",
         noMatch: "아니 일치",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "지오 코딩 {toLocaleString} 이름 * {toLocaleString2}·",
         baseAddedToTheMapAs: "{base} 지도에 추가 {title}·",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocoding 완료. {toLocaleString} 이름 * {toLocaleString2} 이름 *",
-        anErrorOccurred: "오류 발생."
+        anErrorOccurred: "오류가 발생했습니다."
       })
     }
   }

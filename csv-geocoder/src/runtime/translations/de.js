@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocodierung {toLocaleString} von {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Zur Karte hinzugefügt als {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geocoding vollständig. {toLocaleString} von {toLocaleString2} abgestimmt.",
-        anErrorOccurred: "Ein Fehler ist aufgetreten."
+        anErrorOccurred: "Es ist ein Fehler aufgetreten."
       })
     }
   }

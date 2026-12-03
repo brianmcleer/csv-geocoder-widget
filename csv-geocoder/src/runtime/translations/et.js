@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m...{key}",
         fieldIdHelp: "{fieldId}-Appi",
         none: "(Ükski)",
-        replaceFile: "Asenda fail",
+        replaceFile: "Asendab faili",
         dropAFileHere: "Viska fail siia",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLSX · XLS · ODS",
         chooseADifferentFile: "Vali teistsugune fail",
@@ -169,9 +169,9 @@ System.register([], function (e) {
         shapefile: "Kujundusfail",
         allRows: "Kõik read",
         couldNotExportValueValue2: "Ekspordimine nurjus {value}: {value2}",
-        street: "Tänav",
+        street: "Street",
         line2: "Rida 2",
-        city: "Suur linn",
+        city: "City",
         stateRegion: "Riik / piirkond",
         postalCode: "Postiindeks",
         country: "Riik",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokodeerimine {toLocaleString} ühest {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Lisatud kaardile {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokodeerimine lõpetatud. {toLocaleString} ühest {toLocaleString2} sobis.",
-        anErrorOccurred: "Ilmnes tõrge."
+        anErrorOccurred: "Tekkis viga."
       })
     }
   }

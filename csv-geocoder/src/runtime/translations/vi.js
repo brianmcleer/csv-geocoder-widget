@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-{key}",
         fieldIdHelp: "{fieldId}- Trợ giúp",
         none: "(không có)",
-        replaceFile: "Thay thế tệp",
+        replaceFile: "Thay thế tập tin",
         dropAFileHere: "Thả tập tin xuống đây",
         csvTsvTxtXlsxXlsOds: "CSV* TSV* TXT* XLSX* XSSSS· ODS",
         chooseADifferentFile: "Chọn tập tin khác",
@@ -169,12 +169,12 @@ System.register([], function (e) {
         shapefile: "Tập tin Hình",
         allRows: "Mọi hàng",
         couldNotExportValueValue2: "Không thể xuất {value}: {value2}",
-        street: "Đường phố",
+        street: "Phố",
         line2: "Dòng 2",
         city: "Thành phố",
         stateRegion: "Trạng thái / Miền",
         postalCode: "Mã bưu điện",
-        country: "Quốc gia",
+        country: "Nước",
         showHelp: "Hiện trợ giúp",
         matchedTied: "Khớp (đã kết hợp)",
         noMatch: "Không khớp",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocoding {toLocaleString} Kho {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Thêm vào bản đồ {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Hoàn thành nhiệm vụ địa lý. {toLocaleString} Kho {toLocaleString2} trùng khớp.",
-        anErrorOccurred: "Đã xảy ra lỗi."
+        anErrorOccurred: "Gặp lỗi."
       })
     }
   }

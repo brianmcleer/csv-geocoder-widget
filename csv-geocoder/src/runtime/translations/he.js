@@ -7,7 +7,7 @@ System.register([], function (e) {
         chooseFile: "בחר קובץ",
         mapFields: "שדות",
         geocode: "Geocode",
-        cancel: "ביטול",
+        cancel: "בטל",
         clear: "נקה",
         matched: "עקבו",
         failed: "ללא תחרות",
@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m{key}",
         fieldIdHelp: "{fieldId}עזרה",
         none: "(none)",
-        replaceFile: "החלף קובץ",
+        replaceFile: "החלפת קובץ",
         dropAFileHere: "הורד קובץ כאן",
         csvTsvTxtXlsxXlsOds: "CSV - TSV - TXT - XLSX",
         chooseADifferentFile: "בחר קובץ אחר",
@@ -169,9 +169,9 @@ System.register([], function (e) {
         shapefile: "Shapefile",
         allRows: "כל השורות",
         couldNotExportValueValue2: "לא יכול לייצא {value}: {value2}",
-        street: "רחוב",
+        street: "רחוב Street",
         line2: "קו 2",
-        city: "עיר",
+        city: "העיר City",
         stateRegion: "מדינה / אזור",
         postalCode: "קוד דואר",
         country: "מדינה",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geocoding {toLocaleString} של {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} הוספת המפה כמו {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "הגיאוגרף הושלם. {toLocaleString} של {toLocaleString2} מתאים.",
-        anErrorOccurred: "אירעה שגיאה."
+        anErrorOccurred: "טעות התרחשה."
       })
     }
   }

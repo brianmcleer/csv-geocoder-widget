@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-{key}",
         fieldIdHelp: "{fieldId}- Ajuda.",
         none: "(Nenhuma)",
-        replaceFile: "Substituir ficheiro",
+        replaceFile: "Substituir arquivo",
         dropAFileHere: "Largar um ficheiro aqui",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLSX · XLS · ODS",
         chooseADifferentFile: "Escolha um arquivo diferente",

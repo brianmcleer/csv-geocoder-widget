@@ -132,7 +132,7 @@ System.register([], function (e) {
         csvgMKey: "csvg-m-{key}",
         fieldIdHelp: "{fieldId}- palīdzēt",
         none: "(nav)",
-        replaceFile: "Aizstāt failu",
+        replaceFile: "Aizvietot failu",
         dropAFileHere: "Iemetiet failu šeit",
         csvTsvTxtXlsxXlsOds: "CSV · TSV · TXT · XLSX · XLS · ODS",
         chooseADifferentFile: "Izvēlieties citu failu",
@@ -195,7 +195,7 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Ģeokodēšana {toLocaleString} skaits * {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Pievienots kartei kā {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Ģeokodēšana pabeigta. {toLocaleString} skaits * {toLocaleString2} sakrita.",
-        anErrorOccurred: "Radās kļūda."
+        anErrorOccurred: "Gadījās kļūda."
       })
     }
   }
