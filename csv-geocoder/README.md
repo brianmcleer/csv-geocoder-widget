@@ -24,7 +24,7 @@ The matched points are not a temporary graphics overlay. They are added as a cli
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.21
+- ArcGIS Experience Builder Developer Edition 1.22
 - A Map widget on the same page, to draw the matched points (optional for address checking and table export)
 - Network access to the configured Locator service
 
@@ -52,7 +52,7 @@ The matched points are not a temporary graphics overlay. They are added as a cli
 
    The `xlsx` (SheetJS) dependency is vendored with the widget as a local tarball at `vendor/xlsx-0.20.3.tgz`, referenced from `package.json` as `file:vendor/xlsx-0.20.3.tgz`. This is the official, patched SheetJS 0.20.3 release. It is vendored rather than fetched from a registry because SheetJS no longer publishes to npm, and the abandoned npm copy (`xlsx@0.18.5`) has unfixed advisories. Because the tarball ships inside the widget, no external network access is required at install time, and `npm audit` reports zero vulnerabilities.
 
-3. Start Experience Builder from the `client` folder using the command supplied by your 1.21 installation (normally `pnpm start`).
+3. Start Experience Builder from the `client` folder using the command supplied by your 1.22 installation (normally `pnpm start`).
 
 4. Add both this widget and a Map widget to a page. In the CSV Geocoder settings, connect the Map widget and configure the Locator URL or API key as needed.
 
@@ -60,7 +60,7 @@ The matched points are not a temporary graphics overlay. They are added as a cli
 
 The widget carries a self-contained `tsconfig.json` and `src/exb-editor-shims.d.ts` so it can be opened on its own, one widget folder at a time, without the editor trying to read anything under `client/node_modules`. Both are editor-only: `noEmit` is set and the Experience Builder webpack build never reads either file.
 
-On an Experience Builder 1.21 install (pnpm), an editor often cannot read the junctioned files under `client/node_modules` at all, which produces a long list of errors that have nothing to do with the widget:
+On an Experience Builder 1.22 install (pnpm), an editor often cannot read the junctioned files under `client/node_modules` at all, which produces a long list of errors that have nothing to do with the widget:
 
 - `Property 'div' does not exist on type 'JSX.IntrinsicElements'`
 - `This JSX tag requires the module path '@emotion/react/jsx-runtime' to exist`
@@ -83,7 +83,9 @@ ArcGIS Maps SDK modules are imported through Experience Builder's `esri/*` alias
 
 - **Map widget**: Needed to draw the matched points. Without one, the widget still checks addresses and exports the address check table.
 - **Locator URL**: Defaults to the Esri World Geocoding Service. The service must expose `geocodeAddresses`.
-- **API key / token**: Optional in the widget configuration. Use a referrer-restricted credential appropriate for the deployed app.
+- **Secured locators**: Requests go through the Maps SDK's `esri/request`, so a locator secured in your portal runs as the signed-in user. Users who are signed in to the app reach it with no key saved anywhere; others are asked to sign in.
+- **API key / token**: Optional, and only for a locator nobody signs in to (for example Esri's World geocoder in a public app). It is saved in the app, so anyone who opens the app can read it. Use a key limited to geocoding and restricted to the app's address. It is sent in the request body, never in the URL.
+- **Send locator requests through the app's proxy**: Off by default. Turn it on only when the locator is reached through a proxy configured for the app.
 - **Batch size**: Number of addresses sent per request.
 - **Minimum match score**: Results below this 0 to 100 threshold are reported as unmatched with the reason Low score.
 - **Point symbol**: Fill color, size, outline color, and outline width.

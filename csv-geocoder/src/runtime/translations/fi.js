@@ -195,7 +195,24 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokoodaus {toLocaleString} / {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Lisätty karttaan {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokoodaus valmis. {toLocaleString} / {toLocaleString2} Sovittu.",
-        anErrorOccurred: "Virhe tapahtui."
+        anErrorOccurred: "Virhe tapahtui.",
+        statusLowScore: "Low score",
+        statusBlank: "Blank address",
+        statusServiceError: "Service error",
+        fileEmptyNoRows: "File is empty or has no readable rows.",
+        geocodingCancelled: "Geocoding cancelled.",
+        geocodingFailedMessage: "Geocoding failed: {message}",
+        fieldHelpStreet: "Number and street name. Example: \"100 Main Street\".",
+        fieldHelpLine2: "Unit, suite, apartment, or floor.",
+        fieldHelpCity: "City, town, or locality.",
+        fieldHelpRegion: "State, province, or administrative region.",
+        fieldHelpPostal: "ZIP, postcode, or equivalent.",
+        fieldHelpCountry: "Country name or ISO code (e.g. \"US\", \"USA\").",
+        validateSingleField: "Choose the column that contains the full address.",
+        validateStreetRequired: "Map a column to \"Street\". It is required.",
+        layerMatchAddress: "Match address",
+        layerMatchScore: "Match score",
+        layerDefaultTitle: "Geocoded addresses"
       })
     }
   }

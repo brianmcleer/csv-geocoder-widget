@@ -21,6 +21,7 @@ import { loadArcGISJSAPIModules } from 'jimu-arcgis'
 import type { ParsedTable } from './parse-file'
 import type { GeocodeResult } from './geocoder'
 import type { SymbolConfig } from '../../config'
+import { __t } from '../i18n-t'
 
 /** Attribute the match score lands in. */
 export const SCORE_FIELD = 'MATCH_SCORE'
@@ -94,7 +95,7 @@ export function buildFieldPlan (table: ParsedTable): FieldPlanEntry[] {
  */
 export function titleFromFileName (fileName: string): string {
   const stem = fileName.replace(/\.[^./\\]+$/, '').trim()
-  return stem.length > 0 ? stem : 'Geocoded addresses'
+  return stem.length > 0 ? stem : __t("layerDefaultTitle")
 }
 
 export interface CreateLayerOptions {
@@ -139,8 +140,8 @@ export async function createResultsLayer (opts: CreateLayerOptions): Promise<Cre
 
   const fields: any[] = [
     { name: OID_FIELD, alias: 'OBJECTID', type: 'oid' },
-    { name: MATCH_FIELD, alias: 'Match address', type: 'string', length: 512 },
-    { name: SCORE_FIELD, alias: 'Match score', type: 'double' }
+    { name: MATCH_FIELD, alias: __t("layerMatchAddress"), type: 'string', length: 512 },
+    { name: SCORE_FIELD, alias: __t("layerMatchScore"), type: 'double' }
   ]
   for (const f of plan) {
     fields.push({ name: f.name, alias: f.alias, type: 'string', length: f.length })
@@ -186,8 +187,8 @@ export async function createResultsLayer (opts: CreateLayerOptions): Promise<Cre
       type: 'fields',
       fieldInfos: [
         ...plan.map(f => ({ fieldName: f.name, label: f.alias })),
-        { fieldName: SCORE_FIELD, label: 'Match score' },
-        { fieldName: MATCH_FIELD, label: 'Match address' }
+        { fieldName: SCORE_FIELD, label: __t("layerMatchScore") },
+        { fieldName: MATCH_FIELD, label: __t("layerMatchAddress") }
       ]
     }]
   })
@@ -278,23 +279,28 @@ export function uniqueTitle (map: any, wanted: string): string {
 /**
  * Zoom so every point is visible. A single point has no usable extent, so it
  * gets a fixed scale instead of an extent the view would reject.
+ *
+ * Cancellable, per the Maps SDK guidance: the query and both goTo calls take
+ * the signal, so a new run, Remove from map or closing the widget stops a zoom
+ * that is still in flight instead of moving the map afterwards.
  */
-export async function zoomToLayer (view: any, layer: any, count: number): Promise<void> {
+export async function zoomToLayer (view: any, layer: any, count: number, signal?: AbortSignal): Promise<void> {
   if (!view || !layer) return
+  const stopped = (): boolean => signal?.aborted === true
   try {
     await view.when()
     await layer.when()
+    if (stopped()) return
     if (count === 1) {
       const query = layer.createQuery()
       query.returnGeometry = true
-      query.where = '1=1'
-      const res = await layer.queryFeatures(query)
+      const res = await layer.queryFeatures(query, { signal })
       const first = res?.features?.[0]
-      if (first?.geometry) await view.goTo({ target: first.geometry, scale: 4000 })
+      if (first?.geometry && !stopped()) await view.goTo({ target: first.geometry, scale: 4000 }, { signal })
       return
     }
-    if (layer.fullExtent) await view.goTo(layer.fullExtent.clone().expand(1.15))
+    if (layer.fullExtent && !stopped()) await view.goTo(layer.fullExtent.clone().expand(1.15), { signal })
   } catch {
-    /* goTo rejects on rapid view changes; not worth surfacing */
+    /* goTo rejects on rapid view changes and on abort; neither is worth surfacing */
   }
 }

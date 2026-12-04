@@ -37,6 +37,21 @@ export const STATUS_LABEL: { [K in MatchStatus]: string } = {
   error: 'Service error'
 }
 
+/**
+ * On-screen status text in the app language. Exported files keep STATUS_LABEL
+ * (English) so MATCH_STATUS values stay the same whatever language exported them.
+ */
+export function statusText (status: MatchStatus): string {
+  switch (status) {
+    case 'matched': return __t("matched")
+    case 'low-score': return __t("statusLowScore")
+    case 'no-match': return __t("noMatch")
+    case 'blank': return __t("statusBlank")
+    case 'error': return __t("statusServiceError")
+    default: return __t("noMatch")
+  }
+}
+
 /** Display order for breakdowns: matched first, then the ways a row can fail. */
 export const STATUS_ORDER: MatchStatus[] = ['matched', 'low-score', 'no-match', 'blank', 'error']
 

@@ -1,15 +1,21 @@
 /**
  * Thin wrapper around Esri's Locator REST endpoints.
  *
- * We deliberately call the REST endpoints directly with fetch so we can:
- *   - send batches larger than what addressToLocations() allows,
- *   - control the token and proxy behaviour from widget settings, and
- *   - report per-record failures (score < threshold, out-of-quota, etc.).
+ * Batches go to geocodeAddresses through the Maps SDK's esri/request rather
+ * than a plain fetch, so:
+ *   - a secured locator runs as the signed-in user: the SDK's IdentityManager
+ *     adds the portal credential the app already holds, or asks the user to
+ *     sign in. Nobody has to save a token in the app to reach a City locator.
+ *   - the app's proxy rules apply, and the widget's "Use the app's proxy"
+ *     setting forces the proxy for the locator.
+ *   - batches stay larger than addressToLocations() allows, and each record
+ *     still reports why it failed (score below threshold, quota, and so on).
  *
  * Every record comes back with a `status` code so the address-check table
  * export and the Results breakdown can say WHY a row did not match, not just
  * that it did not.
  */
+import { loadArcGISJSAPIModules } from 'jimu-arcgis'
 import { type AddressRole } from '../../config'
 
 export interface GeocodeInput {
@@ -60,6 +66,46 @@ export interface GeocodeOptions {
   onProgress?: (completed: number, total: number) => void
   /** Used to short-circuit if the user cancels. */
   signal?: AbortSignal
+  /** Send every locator request through the app's configured proxy. */
+  useProxy?: boolean
+  /**
+   * The request function. Defaults to the Maps SDK's esri/request; tests pass
+   * their own. Same contract: resolves to { data }, rejects with a name of
+   * AbortError when cancelled.
+   */
+  request?: RequestFn
+}
+
+/** The slice of esri/request this module uses. */
+export type RequestFn = (url: string, options: {
+  method: 'post'
+  query: Record<string, string>
+  responseType: 'json'
+  signal?: AbortSignal
+  useProxy?: boolean
+}) => Promise<{ data: any }>
+
+let sdkRequest: RequestFn | null = null
+
+/** esri/request, loaded once through Experience Builder's module loader. */
+async function loadSdkRequest (): Promise<RequestFn> {
+  if (!sdkRequest) {
+    const [esriRequest] = await loadArcGISJSAPIModules(['esri/request'])
+    sdkRequest = esriRequest as RequestFn
+  }
+  return sdkRequest
+}
+
+/**
+ * One readable line from whatever the request rejected with. esri/request
+ * rejects with an esri Error whose details carry the HTTP status and the
+ * service's own error, for example 498 Invalid token.
+ */
+export function requestErrorMessage (e: any): string {
+  const d = e?.details
+  const code = d?.messageCode ?? d?.httpStatus ?? d?.error?.code
+  const msg = (e?.message as string) || d?.error?.message || String(e)
+  return code && String(msg).indexOf(String(code)) < 0 ? `${code}: ${msg}` : String(msg)
 }
 
 interface GeocodeAddressesResponse {
@@ -113,7 +159,7 @@ export async function geocodeBatch (
   inputs: GeocodeInput[],
   opts: GeocodeOptions
 ): Promise<GeocodeResult[]> {
-  const { url, apiKey, batchSize, minScore, onProgress, signal } = opts
+  const { url, apiKey, batchSize, minScore, onProgress, signal, useProxy } = opts
   const endpoint = `${url.replace(/\/+$/, '')}/geocodeAddresses`
   const out: GeocodeResult[] = []
   let completed = 0
@@ -138,6 +184,7 @@ export async function geocodeBatch (
   if (completed > 0) onProgress?.(completed, inputs.length)
 
   const batches = chunk(toSend, Math.max(1, batchSize))
+  const request = toSend.length > 0 ? (opts.request ?? await loadSdkRequest()) : null
 
   for (const batch of batches) {
     if (signal?.aborted) throw new DOMException('Aborted', 'AbortError')
@@ -147,24 +194,28 @@ export async function geocodeBatch (
       addresses: encodeBatch(batch),
       outSR: '4326'
     }
+    // An app-saved key is only a fallback for a locator nobody signs in to.
+    // It goes in the POST body, never the address. Without one, esri/request
+    // supplies the signed-in user's token for a secured locator.
     if (apiKey) query.token = apiKey
 
     let data: GeocodeAddressesResponse
     try {
-      const body = new URLSearchParams(query)
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-        body,
-        signal
+      const res = await request(endpoint, {
+        method: 'post',
+        query,
+        responseType: 'json',
+        signal,
+        ...(useProxy ? { useProxy: true } : {})
       })
-      if (!response.ok) throw new Error(`Locator request failed with HTTP ${response.status}`)
-      data = await response.json() as GeocodeAddressesResponse
+      data = (res?.data ?? {}) as GeocodeAddressesResponse
     } catch (e) {
       // A cancel must stop the run, not be recorded as a failed batch.
-      if ((e as Error)?.name === 'AbortError') throw e
+      if ((e as Error)?.name === 'AbortError' || signal?.aborted) {
+        throw new DOMException('Aborted', 'AbortError')
+      }
       // Whole-batch failure -> mark every record in the batch as errored.
-      const msg = e instanceof Error ? e.message : String(e)
+      const msg = requestErrorMessage(e)
       for (const i of batch) {
         out.push({
           objectId: i.objectId, point: null, score: 0, matchAddress: '', status: 'error', error: msg

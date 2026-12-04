@@ -195,7 +195,24 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "การเขียนภาพ {toLocaleString} ของ {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} เพิ่มเข้ากับแผนที่เป็น {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "การยึดเหนี่ยวเสร็จสมบูรณ์ {toLocaleString} ของ {toLocaleString2} ตรงกัน",
-        anErrorOccurred: "เกิดข้อผิดพลาดขึ้น"
+        anErrorOccurred: "เกิดข้อผิดพลาดขึ้น",
+        statusLowScore: "Low score",
+        statusBlank: "Blank address",
+        statusServiceError: "Service error",
+        fileEmptyNoRows: "File is empty or has no readable rows.",
+        geocodingCancelled: "Geocoding cancelled.",
+        geocodingFailedMessage: "Geocoding failed: {message}",
+        fieldHelpStreet: "Number and street name. Example: \"100 Main Street\".",
+        fieldHelpLine2: "Unit, suite, apartment, or floor.",
+        fieldHelpCity: "City, town, or locality.",
+        fieldHelpRegion: "State, province, or administrative region.",
+        fieldHelpPostal: "ZIP, postcode, or equivalent.",
+        fieldHelpCountry: "Country name or ISO code (e.g. \"US\", \"USA\").",
+        validateSingleField: "Choose the column that contains the full address.",
+        validateStreetRequired: "Map a column to \"Street\". It is required.",
+        layerMatchAddress: "Match address",
+        layerMatchScore: "Match score",
+        layerDefaultTitle: "Geocoded addresses"
       })
     }
   }

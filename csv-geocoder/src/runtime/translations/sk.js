@@ -195,7 +195,24 @@ System.register([], function (e) {
         geocodingToLocaleStringOfToLocaleString2: "Geokódovanie {toLocaleString} z {toLocaleString2}.",
         baseAddedToTheMapAs: "{base} Pridané na mapu {title}.",
         geocodingCompleteToLocaleStringOfToLocaleString2Matched: "Geokódovanie dokončené. {toLocaleString} z {toLocaleString2} Spárované.",
-        anErrorOccurred: "Nastala chyba."
+        anErrorOccurred: "Nastala chyba.",
+        statusLowScore: "Low score",
+        statusBlank: "Blank address",
+        statusServiceError: "Service error",
+        fileEmptyNoRows: "File is empty or has no readable rows.",
+        geocodingCancelled: "Geocoding cancelled.",
+        geocodingFailedMessage: "Geocoding failed: {message}",
+        fieldHelpStreet: "Number and street name. Example: \"100 Main Street\".",
+        fieldHelpLine2: "Unit, suite, apartment, or floor.",
+        fieldHelpCity: "City, town, or locality.",
+        fieldHelpRegion: "State, province, or administrative region.",
+        fieldHelpPostal: "ZIP, postcode, or equivalent.",
+        fieldHelpCountry: "Country name or ISO code (e.g. \"US\", \"USA\").",
+        validateSingleField: "Choose the column that contains the full address.",
+        validateStreetRequired: "Map a column to \"Street\". It is required.",
+        layerMatchAddress: "Match address",
+        layerMatchScore: "Match score",
+        layerDefaultTitle: "Geocoded addresses"
       })
     }
   }

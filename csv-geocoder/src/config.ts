@@ -35,7 +35,7 @@ export interface Config {
   batchSize: number
   /** Minimum score (0-100) to accept a match. Lower scores are reported as failures. */
   minScore: number
-  /** When true, run requests through the proxy configured for the app. */
+  /** When true, locator requests are forced through the app's proxy (esri/request useProxy). */
   useProxy: boolean
   /** Default symbol drawn on the map for each geocoded point. */
   symbol: SymbolConfig

@@ -26,12 +26,12 @@ interface RoleDef {
 }
 
 const MULTI_ROLES: RoleDef[] = [
-    { key: 'Address', get label () { return __t("street") }, help: 'Number and street name. Example: "100 Main Street".', required: true },
-    { key: 'Address2', get label () { return __t("line2") }, help: 'Unit, suite, apartment, or floor.' },
-    { key: 'City', get label () { return __t("city") }, help: 'City, town, or locality.' },
-    { key: 'Region', get label () { return __t("stateRegion") }, help: 'State, province, or administrative region.' },
-    { key: 'Postal', get label () { return __t("postalCode") }, help: 'ZIP, postcode, or equivalent.' },
-    { key: 'Country', get label () { return __t("country") }, help: 'Country name or ISO code (e.g. "US", "USA").' }
+    { key: 'Address', get label () { return __t("street") }, get help () { return __t("fieldHelpStreet") }, required: true },
+    { key: 'Address2', get label () { return __t("line2") }, get help () { return __t("fieldHelpLine2") } },
+    { key: 'City', get label () { return __t("city") }, get help () { return __t("fieldHelpCity") } },
+    { key: 'Region', get label () { return __t("stateRegion") }, get help () { return __t("fieldHelpRegion") } },
+    { key: 'Postal', get label () { return __t("postalCode") }, get help () { return __t("fieldHelpPostal") } },
+    { key: 'Country', get label () { return __t("country") }, get help () { return __t("fieldHelpCountry") } }
 ]
 
 /**
@@ -276,9 +276,9 @@ export default FieldMapper
 
 export function validateMapping(m: FieldMapping): string | null {
     if (m.mode === 'single') {
-        if (!m.singleField) return 'Choose the column that contains the full address.'
+        if (!m.singleField) return __t("validateSingleField")
         return null
     }
-    if (!m.multi.Address) return 'Map a column to "Street". It is required.'
+    if (!m.multi.Address) return __t("validateStreetRequired")
     return null
 }

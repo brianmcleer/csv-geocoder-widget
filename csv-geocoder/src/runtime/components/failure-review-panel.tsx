@@ -4,7 +4,7 @@ import { type GeocodeResult, type MatchStatus } from '../utils/geocoder'
 import { type FieldMapping } from './field-mapper'
 import { submittedAddress } from '../utils/address-text'
 import {
-    STATUS_LABEL, STATUS_ORDER, failReason, exportCSV, exportFileName, downloadBlob
+    statusText, STATUS_ORDER, failReason, exportCSV, exportFileName, downloadBlob
 } from '../utils/exporters'
 import { hooks as __exbI18nHooks } from 'jimu-core';
 import __exbI18nMessages from '../translations/default';
@@ -80,7 +80,7 @@ const FailureReviewPanel = (props: Props): React.ReactElement => {
                 String(result.objectId + 2),
                 formatSubmittedAddress(row, mapping),
                 failReason(result, minScore),
-                STATUS_LABEL[result.status],
+                statusText(result.status),
                 result.matchAddress,
                 ...rowValues
             ].join(' ').toLowerCase()
@@ -546,7 +546,7 @@ const FailureReviewPanel = (props: Props): React.ReactElement => {
                     >
                         <option value='any'>{t('anyReasonFailuresCount', { failuresCount: failures.length.toLocaleString(__locale()) })}</option>
                         {presentStatuses.map(s => (
-                            <option key={s} value={s}>{STATUS_LABEL[s]} ({(statusCounts[s] ?? 0).toLocaleString(__locale())})</option>
+                            <option key={s} value={s}>{statusText(s)} ({(statusCounts[s] ?? 0).toLocaleString(__locale())})</option>
                         ))}
                     </select>
                 </div>
@@ -571,7 +571,7 @@ const FailureReviewPanel = (props: Props): React.ReactElement => {
                                             {t('recordObjectIdSourceRowObjectId2', { objectId: (result.objectId + 1).toLocaleString(__locale()), objectId2: (result.objectId + 2).toLocaleString(__locale()) })}
                                         </span>
                                         <span className='chips'>
-                                            <span className='status-chip'>{STATUS_LABEL[result.status]}</span>
+                                            <span className='status-chip'>{statusText(result.status)}</span>
                                             <span className='score'>
                                                 {result.score > 0 ? t('scoreScore', { score: Math.round(result.score) }) : t('noScore')}
                                             </span>

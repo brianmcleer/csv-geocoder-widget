@@ -18,7 +18,7 @@ import Tooltip from './components/tooltip'
 import ExportBar from './components/export-bar'
 import FailureReviewPanel from './components/failure-review-panel'
 import {
-    countByStatus, filterByScope, exportCSV, exportFileName, downloadBlob, STATUS_LABEL
+    countByStatus, filterByScope, exportCSV, exportFileName, downloadBlob, statusText
 } from './utils/exporters'
 import HelpPopup from './components/HelpPopup'
 import FirstRunHint from './components/FirstRunHint'
@@ -270,6 +270,8 @@ const Widget = (props: WidgetProps): React.ReactElement => {
     React.useEffect(() => { beaconRef.current = beacon.init(props) }, [])
 
     const abortRef = React.useRef<AbortController | null>(null)
+    /** The zoom after a run. Aborted by the next run, Remove from map, and unmount. */
+    const zoomAbortRef = React.useRef<AbortController | null>(null)
     const reviewTriggerRef = React.useRef<HTMLButtonElement>(null)
     const jmvRef = React.useRef<JimuMapView | null>(null)
     const failurePanelId = React.useId()
@@ -338,6 +340,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
     // the explicit way to take it off.
     hooks.useUnmount(() => {
         abortRef.current?.abort()
+        zoomAbortRef.current?.abort()
     })
 
     // -- File handling ---------------------------------------------------------
@@ -349,7 +352,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         try {
             const table = await parseAddressFile(file)
             if (table.rows.length === 0) {
-                setState(s => ({ ...s, phase: 'error', error: 'File is empty or has no readable rows.' }))
+                setState(s => ({ ...s, phase: 'error', error: __t("fileEmptyNoRows") }))
                 return
             }
             const guess = guessAddressMapping(table.fields)
@@ -415,7 +418,10 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         map.add(created.layer)
 
         if (cfg.zoomToResults) {
-            void zoomToLayer(jmv.view, created.layer, created.count)
+            zoomAbortRef.current?.abort()
+            const zoomAc = new AbortController()
+            zoomAbortRef.current = zoomAc
+            void zoomToLayer(jmv.view, created.layer, created.count, zoomAc.signal)
         }
 
         return { title: created.title, count: created.count }
@@ -442,6 +448,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         const inputs = buildInputs(runTable, runMapping)
         const ac = new AbortController()
         abortRef.current = ac
+        zoomAbortRef.current?.abort()
         setQuickExport(null)
 
         setState(s => ({
@@ -457,6 +464,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
             const results = await geocodeBatch(inputs, {
                 url: cfg.geocoderUrl,
                 apiKey: cfg.apiKey || undefined,
+                useProxy: cfg.useProxy === true,
                 batchSize: cfg.batchSize,
                 minScore: cfg.minScore,
                 signal: ac.signal,
@@ -467,21 +475,23 @@ const Widget = (props: WidgetProps): React.ReactElement => {
             const layerInfo = await addResultsLayer(results, runTable)
             setState(s => ({ ...s, phase: 'done', results, resultMapping: runMapping, layerInfo }))
         } catch (e) {
-            beaconRef.current?.error(e, 'geocode')
-            if ((e as Error).name === 'AbortError') {
-                setState(s => ({ ...s, phase: 'mapping', error: 'Geocoding cancelled.' }))
+            // A cancel is the user's choice, not a failure: no error telemetry for it.
+            if ((e as Error)?.name === 'AbortError') {
+                setState(s => ({ ...s, phase: 'mapping', error: __t("geocodingCancelled") }))
                 return
             }
+            beaconRef.current?.error(e, 'geocode')
             setState(s => ({
                 ...s,
                 phase: 'error',
-                error: `Geocoding failed: ${e instanceof Error ? e.message : String(e)}`
+                error: __t("geocodingFailedMessage", { message: e instanceof Error ? e.message : String(e) })
             }))
         }
     }
 
     const onRemoveLayer = React.useCallback((): void => {
         beaconRef.current?.action('remove-layer')
+        zoomAbortRef.current?.abort()
         const map = jmvRef.current?.view?.map
         removeOwnLayers(map, layerIdPrefix)
         setState(s => ({ ...s, layerInfo: null }))
@@ -991,7 +1001,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
                                     .filter(k => statusCounts[k] > 0)
                                     .map(k => (
                                         <li key={k}>
-                                            <strong>{statusCounts[k].toLocaleString(__locale())}</strong> {STATUS_LABEL[k].toLowerCase()}
+                                            <strong>{statusCounts[k].toLocaleString(__locale())}</strong> {statusText(k)}
                                         </li>
                                     ))}
                                 {statusCounts.tied > 0 && (

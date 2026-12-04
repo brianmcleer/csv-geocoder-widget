@@ -2,6 +2,25 @@
 
 All notable changes to the CSV Geocoder widget. Newest first.
 
+## 1.2.2 (2026-12-04)
+
+Esri guidance check (Maps SDK for JavaScript, authentication, accessibility) on Experience Builder 1.22.
+
+### Fixed
+
+- Zoom after a run is cancellable: the single-point query and both `goTo` calls take an `AbortSignal`, and a new run, **Remove from map** or closing the widget stops a zoom still in flight. The query keeps the `createQuery()` default instead of forcing `where = '1=1'`.
+- A user cancel is no longer sent to telemetry as a geocode error.
+- Settings: every input, select and checkbox has a label tied to it (`htmlFor`/`id`), so screen readers announce it. The **Show help guide** checkbox no longer overrides its visible label with `aria-label`.
+- Settings: the API key box says beside it that the key is saved in the app and readable by anyone who opens it, and to use a key limited to geocoding and restricted to the app's address.
+- On-screen text that was still hard-coded English now comes from `translations/default.ts`: status labels on the Results card and in the review panel, the empty-file, cancelled and failed messages, the field-mapper help and validation messages, and the layer's popup labels, field aliases and default title. Exported files keep English `MATCH_STATUS` values so they read the same whatever language exported them. The new keys need a translation pass (`exb-i18n sync`).
+
+- Locator requests go through the Maps SDK's `esri/request` instead of a plain `fetch`. A locator secured in the portal now runs as the signed-in user (IdentityManager supplies the credential, or asks the user to sign in), so a City locator no longer needs a token saved in the app. A saved key is still sent, in the POST body, for locators nobody signs in to. Service errors read with their code, for example `498: Invalid token.`
+- The **useProxy** setting was saved but never read. It now forces locator requests through the app's proxy, and settings has a checkbox for it.
+
+### Changed
+
+- README names Experience Builder 1.22. `manifest.json` targets `exbVersion` 1.22.0, and the widget ships 39 translated locales.
+
 ## 1.2.1 (2026-11-17)
 
 - Dependencies: papaparse 5.7.0 to 5.7.1 (Dependabot PR #3). `package.json` floor raised to `^5.7.1`; `package-lock.json` and `pnpm-lock.yaml` updated in the EB source so `publish.ps1` does not mirror the old lockfiles back over it. No code change.
