@@ -44,14 +44,14 @@ csv-geocoder-widget/
 ## Install (downstream users)
 
 1. Place the `csv-geocoder/` folder directly inside your EB install at `client/your-extensions/widgets/csv-geocoder/` so `manifest.json` sits directly inside that folder, not nested.
-2. From the `client` folder, run `npm install`. EB picks up the widget's dependencies from its `package.json` automatically.
-3. Run `npm start`, then add the widget to a page that has a Map widget.
+2. From the `client` folder, run `pnpm install` (Experience Builder 1.21 and later) or `npm install` (1.20 and earlier). EB picks up the widget's dependencies from its `package.json` automatically.
+3. Run `pnpm start` (`npm start` on 1.20 and earlier), then add the widget to a page that has a Map widget.
 
 Full steps are in [`csv-geocoder/README.md`](csv-geocoder/README.md), including settings, usage, and troubleshooting.
 
 ## Publishing (maintainer)
 
-This repo follows the City of Grand Junction widget-publishing convention (see the GIS team handoff playbook). The `publish.ps1` script automates the workflow:
+This repo follows the City of Grand Junction widget-publishing convention (see the GIS Division handoff playbook). The `publish.ps1` script automates the workflow:
 
 1. Edit the three variables at the top of `publish.ps1`:
    - `$WidgetName` - the widget folder name (default `csv-geocoder`)
