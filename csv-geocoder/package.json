@@ -32,13 +32,13 @@
     "export"
   ],
   "dependencies": {
-    "papaparse": "^5.7.1",
+    "papaparse": "^5.7.2",
     "xlsx": "file:vendor/xlsx-0.20.3.tgz",
     "@mapbox/shp-write": "^0.4.3"
   },
   "devDependencies": {
-    "@types/papaparse": "^5.3.14",
-    "@types/react": "^19.3.3",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@emotion/react": "^11.14.0"
   }
