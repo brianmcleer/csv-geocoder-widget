@@ -2,6 +2,10 @@
 
 All notable changes to the CSV Geocoder widget. Newest first.
 
+## 1.2.3 (2026-12-21)
+
+- Dependencies (Dependabot PR #5): papaparse 5.7.1 to 5.7.2, @types/papaparse 5.5.2 to 5.5.3, @types/react 19.3.3 to 19.3.4. `package.json` floors raised to match; `package-lock.json` and `pnpm-lock.yaml` updated in the EB source so `publish.ps1` does not mirror the old lockfiles back over them. No code change.
+
 ## 1.2.2 (2026-12-04)
 
 Esri guidance check (Maps SDK for JavaScript, authentication, accessibility) on Experience Builder 1.22.
