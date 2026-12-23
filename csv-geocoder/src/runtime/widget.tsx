@@ -1,7 +1,7 @@
 import {
-    React, jsx, css, type AllWidgetProps, hooks
+    React, jsx, css, type AllWidgetProps, hooks, DataSourceManager, DataSourceStatus
 } from 'jimu-core'
-import { JimuMapViewComponent, type JimuMapView } from 'jimu-arcgis'
+import { JimuMapViewComponent, type JimuMapView, loadArcGISJSAPIModules } from 'jimu-arcgis'
 import { Button } from 'jimu-ui'
 import { CalciteIcon } from 'calcite-components'
 
@@ -11,6 +11,8 @@ import { geocodeBatch, type GeocodeResult, type GeocodeInput } from './utils/geo
 import {
     createResultsLayer, removeOwnLayers, titleFromFileName, uniqueTitle, zoomToLayer
 } from './utils/feature-layer'
+import { resultsAsDataEnabled, outputDataSourceId, buildResultRows } from './utils/result-records'
+import { submittedAddress } from './utils/address-text'
 
 import FileUpload from './components/file-upload'
 import FieldMapper, { type FieldMapping, validateMapping } from './components/field-mapper'
@@ -319,6 +321,50 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         dismissHint()
     }, [dismissHint])
 
+    // -- Geocoded points as data (off unless turned on in settings) -------------
+    // Hands the matched points of a run to the widget's output data source, so a
+    // Table, List or Chart set up in the builder fills in. An empty list empties
+    // it. The map layer is separate and is not touched.
+    const resultsAsData = resultsAsDataEnabled(config)
+    const publishRunRef = React.useRef(0)
+    const publishResults = React.useCallback(async (
+        results: GeocodeResult[] | null,
+        table: ParsedTable | null,
+        mapping: FieldMapping | null
+    ): Promise<void> => {
+        if (!resultsAsData) return
+        const run = ++publishRunRef.current
+        try {
+            const rows = buildResultRows(results, (objectId: number) => (
+                table && mapping ? submittedAddress(table.rows[objectId], mapping) : ''
+            ))
+            const dsm = DataSourceManager.getInstance()
+            const dsId = outputDataSourceId(widgetId)
+            let ds: any = dsm.getDataSource(dsId)
+            if (!ds) ds = await dsm.createDataSource(dsId)
+            if (run !== publishRunRef.current) return
+            if (!ds || typeof ds.setSourceFeatures !== 'function') return
+            let features: any[] = []
+            if (rows.length) {
+                const [Graphic, Point] = await loadArcGISJSAPIModules(['esri/Graphic', 'esri/geometry/Point'])
+                if (run !== publishRunRef.current) return
+                features = rows.map(row => new Graphic({
+                    geometry: new Point({ longitude: row.longitude, latitude: row.latitude, spatialReference: { wkid: 4326 } }),
+                    attributes: row.attributes
+                }))
+            }
+            await ds.setSourceFeatures(features, { geometryType: 'point' })
+            ds.setStatus(DataSourceStatus.Unloaded)
+            ds.setCountStatus(DataSourceStatus.Unloaded)
+        } catch (e) {
+            // An app saved before the setting was turned on has no output data source
+            // yet; opening the widget settings and saving the app creates it.
+            beaconRef.current?.error(e, 'results-data')
+        }
+    }, [resultsAsData, widgetId])
+    // Start empty so a table wired to it shows no rows, not a loading state.
+    React.useEffect(() => { void publishResults(null, null, null) }, [resultsAsData])
+
     // -- Help content ----------------------------------------------------------
     // Each flag is computed from the same check the UI itself uses, so the guide
     // never describes a control that is not on screen.
@@ -326,8 +372,9 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         mapConnected: !!useMapWidgetIds?.length,
         zoomToResults: cfg.zoomToResults,
         replaceLayer: cfg.replacePreviousLayer,
-        worldLocator: isWorldLocator(cfg.geocoderUrl || '')
-    }), [useMapWidgetIds, cfg.zoomToResults, cfg.replacePreviousLayer, cfg.geocoderUrl])
+        worldLocator: isWorldLocator(cfg.geocoderUrl || ''),
+        resultsAsData: resultsAsData
+    }), [useMapWidgetIds, cfg.zoomToResults, cfg.replacePreviousLayer, cfg.geocoderUrl, resultsAsData])
 
     const helpSections = React.useMemo(
         () => buildHelpSections(t, helpFeatures),
@@ -473,6 +520,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
                 }
             })
             const layerInfo = await addResultsLayer(results, runTable)
+            void publishResults(results, runTable, runMapping)
             setState(s => ({ ...s, phase: 'done', results, resultMapping: runMapping, layerInfo }))
         } catch (e) {
             // A cancel is the user's choice, not a failure: no error telemetry for it.
@@ -494,8 +542,9 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         zoomAbortRef.current?.abort()
         const map = jmvRef.current?.view?.map
         removeOwnLayers(map, layerIdPrefix)
+        void publishResults(null, null, null)
         setState(s => ({ ...s, layerInfo: null }))
-    }, [layerIdPrefix])
+    }, [layerIdPrefix, publishResults])
 
     // Clear empties the form only. Layers already on the map are left alone, so
     // somebody can geocode a second file without losing the first one.

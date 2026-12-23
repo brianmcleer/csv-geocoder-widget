@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Карта рухається, щоб відповідати точкам, коли обробка геокодування.",
         helpLayer5: "Натискання Geocode знову замінює шар з останнього запуску, тому карта не заповнюється, поки ви зафіксуєте файл і спробуйте знову.",
         helpLayer5Keep: "Пресування Geocode знову додає ще один шар біля першого, зануреного (2), (3) і так далі.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Зняти з карти знову шар. Очистити не: він вимовує форму і залишає ваші шари самостійно.",
         helpLayer7: "Шар триває до тих пір, поки додаток залишається відкритим. Закрийте вкладку і він пішов, щоб використовувати 4. Експортувати, якщо необхідно зберегти його.",
         helpResultsTitle: "Читання результатів",

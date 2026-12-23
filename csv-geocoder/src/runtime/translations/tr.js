@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Harita, geocoding bittiği zaman noktaları sığacak.",
         helpLayer5: "Geocode'u tekrar son işinizden katmanı değiştirir, bu yüzden harita bir dosyayı düzeltip tekrar deneyin.",
         helpLayer5Keep: "Geocode'u bir kez daha ilk bir, (2), (3) ve bu yüzden başka bir katman daha ekliyor.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Haritadan kaldırıldı tekrar tabakayı alır. Clear yapmaz: formu boşaltır ve tabakalarınızı yalnız bırakır.",
         helpLayer7: "Katman, uygulama açık kaldığı sürece sürer. sekmeyi kapatın ve gitti, 4. Bunu tutmanız gerekiyorsa ihracat.",
         helpResultsTitle: "Sonuçları okumak",

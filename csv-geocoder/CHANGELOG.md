@@ -2,6 +2,17 @@
 
 All notable changes to the CSV Geocoder widget. Newest first.
 
+## 1.3.0 (2026-12-23)
+
+### Added
+
+- Geocoded points as data, off by default. Tick **Geocoded points as data** in the widget settings and the app gets a data source that holds the matched points of the last run. It has the same fields for every file (`SourceRow`, `Address`, `MatchAddress`, `MatchScore`), so a Table, List or Chart can be set up in the builder before anybody uploads a file, and data actions work on it.
+- The map layer is unchanged and still carries every column of the uploaded file. The data source is filled after each run and emptied by **Remove from map**.
+- Apps with the setting off are unchanged: no data source is added and nothing is published.
+- Help guide: one new line under the map layer section, shown only when the setting is on.
+- Tests: `tests/result-records.test.cjs` (13 tests), the widget's first. Run with `node --test tests/result-records.test.cjs`.
+- Seen in a running app (EB 1.22, Chrome): ticking the box in settings added the data source and other setting changes kept it. A four row file against the City locator gave three records with the right fields and points, and **Remove from map** emptied it. Not yet tried with a Table or Chart widget pointed at it.
+
 ## 1.2.3 (2026-12-21)
 
 - Dependencies (Dependabot PR #5): papaparse 5.7.1 to 5.7.2, @types/papaparse 5.5.2 to 5.5.3, @types/react 19.3.3 to 19.3.4. `package.json` floors raised to match; `package-lock.json` and `pnpm-lock.yaml` updated in the EB source so `publish.ps1` does not mirror the old lockfiles back over them. No code change.

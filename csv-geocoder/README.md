@@ -92,6 +92,7 @@ ArcGIS Maps SDK modules are imported through Experience Builder's `esri/*` alias
 - **Default address mode**: Separate columns or one full-address column.
 - **Zoom to results**: Fits the connected map to matched points when geocoding completes.
 - **Layer title**: Title of the layer added to the map. Leave it blank and the layer takes the name of the uploaded file, so `Hydrants.csv` becomes a layer called `Hydrants`.
+- **Geocoded points as data**: Off by default. Adds a data source to the app that holds the matched points of the last run with a fixed set of fields: `SourceRow` (row in the uploaded spreadsheet, headings are row 1), `Address` (what was sent), `MatchAddress` and `MatchScore`. Because the fields are the same for every file, a Table, List or Chart can be pointed at it in the builder ahead of time, and data actions work on it. The map layer still carries every column of the file. Filled after each run, emptied by **Remove from map**. Save the app after turning it on so the data source exists.
 - **Replace the previous layer on a new run**: On by default, so running Geocode a second time replaces the layer the previous run added instead of filling the map up. Turn it off and each run adds another layer, numbered `(2)`, `(3)` and so on.
 
 ### Choosing single vs separate address fields
@@ -156,6 +157,14 @@ The Shapefile export downloads as a `.zip` named like `<file>_geocoded_shapefile
 4. Upload that new zip to ArcGIS Online, Portal, or your target application.
 
 GeoJSON and KML have no such step; they download as a single ready-to-use file. If you have a choice and just need the points in a web map quickly, GeoJSON is the simplest path.
+
+## Tests
+
+From the widget folder, with Experience Builder's `node_modules` installed:
+
+```
+node --test tests/result-records.test.cjs
+```
 
 ## Security and data handling
 

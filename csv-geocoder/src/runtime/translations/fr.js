@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "La carte se déplace pour s'adapter aux points lorsque le géocodage se termine.",
         helpLayer5: "En appuyant à nouveau sur Geocode remplace le calque de votre dernière exécution, de sorte que la carte ne remplit pas pendant que vous corrigez un fichier et essayez à nouveau.",
         helpLayer5Keep: "Presser Geocode ajoute encore un autre calque à côté du premier, numéroté (2), (3) et ainsi de suite.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Supprimer de la carte enlève à nouveau le calque. Effacer ne : il vide la forme et laisse vos couches seules.",
         helpLayer7: "Le calque dure aussi longtemps que l'application reste ouverte. Fermez l'onglet et il est parti, alors utilisez 4. Exportez si vous avez besoin de le garder.",
         helpResultsTitle: "Lecture des résultats",

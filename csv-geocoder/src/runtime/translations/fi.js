@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Kartta siirtyy sopimaan pisteitä, kun geokoodaus päättyy.",
         helpLayer5: "Painaminen Geocode jälleen korvaa kerroksen edellisestä suorituksesta, joten kartta ei täytä kun korjaat tiedoston ja yritä uudelleen.",
         helpLayer5Keep: "Painaminen Geocode lisää jälleen toinen kerros vieressä ensimmäinen, numeroitu (2), (3) ja niin edelleen.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Poistaa kartalta kerroksen uudelleen. Tyhjennä ei: se tyhjentää muodon ja jättää kerrokset yksin.",
         helpLayer7: "Kerros kestää niin kauan kuin sovellus pysyy auki. Sulje välilehti ja se on poissa, joten käytä 4. Vie, jos haluat pitää sen.",
         helpResultsTitle: "Tulosten lukeminen",

@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Žemėlapis juda, kad tilptų taškus, kai geokodavimas baigiasi.",
         helpLayer5: "Paspaudus Geocode vėl pakeičia sluoksnį iš savo paskutinio paleisti, todėl žemėlapis neužpildo, o jūs nustatyti failą ir bandykite dar kartą.",
         helpLayer5Keep: "Spaudžiant Geokodas vėl prideda kitą sluoksnį šalia pirmojo, sunumeruotas (2), (3) ir pan.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Pašalinkite iš žemėlapio vėl nuima sluoksnį. Skaidrus ne: jis tuštinasi formą ir palieka savo sluoksnius vienas.",
         helpLayer7: "Sluoksnis tęsiasi tol, kol programa lieka atvira. Uždarykite skirtuką ir jis dingo, todėl naudokite 4. Eksportuoti, jei reikia jį pasilikti.",
         helpResultsTitle: "Rezultatų skaitymas",

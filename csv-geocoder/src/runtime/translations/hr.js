@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Karta se kreće kako bi odgovarala točkama kada se geokodiranje završi.",
         helpLayer5: "Pritisnite Geocode ponovno zamjenjuje sloj iz vašeg posljednjeg pokretanja, tako da se karta ne popuni dok popravite datoteku i pokušajte ponovno.",
         helpLayer5Keep: "Pritisnite Geocode opet dodaje još jedan sloj pored prvog, numeriran (2), (3) i tako dalje.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Uklonite s karte ponovno skida sloj. Clear ne: to prazni oblik i ostavlja svoje slojeve na miru.",
         helpLayer7: "Sloj traje sve dok aplikacija ostaje otvorena. Zatvori karticu i ona je nestala, pa koristite 4. Izvoz ako je potrebno da ga zadržite.",
         helpResultsTitle: "Čitanje rezultata",

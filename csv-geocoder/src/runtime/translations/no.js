@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Kartet beveger seg for å passe punktene når geokodningen er ferdig.",
         helpLayer5: "Trykker Geocode igjen erstatter laget fra din siste kjøring, så kartet ikke fyller opp mens du fikser en fil og prøver igjen.",
         helpLayer5Keep: "Trykker Geocode igjen legger et annet lag ved siden av den første, nummerert (2), (3) og så videre.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Fjern fra kartet tar laget av igjen. Klart ikke: det tømmer skjemaet og lar lagene dine være alene.",
         helpLayer7: "Laget varer så lenge appen holder seg åpen. Lukk fanen og den er borte, så bruk 4. Eksporter hvis du må beholde den.",
         helpResultsTitle: "Lese resultatene",

@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "地図は、ジオコーディングが完了したときにポイントに合わせて移動します。",
         helpLayer5: "Geocode を押すと、最後の実行からレイヤーを再び置き換えるので、ファイルを修正して再度試してみてください。",
         helpLayer5Keep: "Geocode を押すと、最初の 1 つ、番号(2)、(3) の横に別のレイヤーを追加します。",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "地図から削除するとレイヤーが再びオフになります。 クリアはしない:フォームを空にしてレイヤーだけを残します。",
         helpLayer7: "レイヤーはアプリが開く限り続きます。 タブを閉じて、それがなくなっているので、4を使用します。 保存する必要がある場合は、エクスポートします。",
         helpResultsTitle: "結果を読む",

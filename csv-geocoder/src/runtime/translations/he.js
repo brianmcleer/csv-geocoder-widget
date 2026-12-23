@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "המפה נעה כדי להתאים את הנקודות כאשר גיקול מסתיים.",
         helpLayer5: "לחיצה על Geocode שוב מחליפה את השכבה מהריצה האחרונה שלך, כך המפה לא ממלאת בעת תיקון קובץ ולנסות שוב.",
         helpLayer5Keep: "לחיצה על Geocode שוב מוסיפה שכבה נוספת לצד הראשון, מספר (2), (3) וכן הלאה.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "הסר מהמפה לוקח את השכבה שוב. ברור לא: הוא מרוקן את הצורה ומשאיר את השכבות שלך לבד.",
         helpLayer7: "השכבה נמשכת כל עוד האפליקציה נשארת פתוחה. סגור את הכרטיסיה וזה נעלם, אז להשתמש 4. הייצוא אם אתה צריך לשמור אותו.",
         helpResultsTitle: "לקרוא את התוצאות",

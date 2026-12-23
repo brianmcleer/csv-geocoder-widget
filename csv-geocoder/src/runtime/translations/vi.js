@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Bản đồ di chuyển để phù hợp với các điểm khi địa lý hóa kết thúc.",
         helpLayer5: "Nhấn Geoc mã một lần nữa thay thế lớp từ lần chạy cuối, vì vậy bản đồ không điền đầy khi bạn sửa chữa tập tin rồi thử lại.",
         helpLayer5Keep: "Nhấn lại Geode thêm lớp khác bên cạnh lớp thứ nhất, số (2), (3) v.v...",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Loại bỏ khỏi bản đồ gỡ bỏ lớp học một lần nữa. Không rõ ràng: nó loại bỏ hình dạng và để cho các lớp của bạn yên.",
         helpLayer7: "Lớp học kéo dài chừng nào ứng dụng còn mở. Đóng thẻ và nó biến mất, vì vậy hãy dùng 4. Xuất khẩu nếu bạn cần giữ nó.",
         helpResultsTitle: "Đọc kết quả",

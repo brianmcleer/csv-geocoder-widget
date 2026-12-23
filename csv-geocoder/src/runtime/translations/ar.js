@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "تتحرك الخريطة لتلائم النقاط عندما ينتهي الترميز",
         helpLayer5: "الضغط على (جيكودي) يُستبدل الطبقات من آخر ركض لك لذا الخريطة لا تملأ بينما تُصلح ملف وتُحاول ثانيةً",
         helpLayer5Keep: "ويضيف الضغط على \" Geocode \" مرة أخرى طبقة أخرى إلى جانب الطبعة الأولى، المرقمة (2)، (3) وما إلى ذلك.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "إنزلْ من الخريطةِ يَأْخذُ طبقةَ مِنْ ثانيةً. المكان خالٍ لا: إنه يفرغ الشكل ويترك طبقاتكِ لوحدها",
         helpLayer7: "الطبقة تدوم ما دام التطبيق مفتوحا اغلق الخط واختفى لذا استخدم 4 التصدير إذا كنت بحاجة إلى الاحتفاظ به.",
         helpResultsTitle: "قراءة النتائج",

@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Karte pārceļas uz vietu, kad beidzas ģeokodēšana.",
         helpLayer5: "Nospiežot Geocode atkal aizstāj slāni no jūsu pēdējā palaist, tāpēc karte nav aizpildīt, kamēr jūs noteikt failu un mēģināt vēlreiz.",
         helpLayer5Keep: "Nospiežot Geocode atkal pievieno vēl vienu slāni blakus pirmajam, numurēts (2) (3) un tā tālāk.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Izņemt no kartes atkal noņem slāni. Skaidrs nav: tas iztukšo formu un atstāj jūsu slāņi viens pats.",
         helpLayer7: "Slānis ilgst tik ilgi, kamēr lietotne paliek atvērta. Aizvērt cilni, un tas ir pagājis, tāpēc izmantojiet 4. Eksportēt, ja nepieciešams.",
         helpResultsTitle: "Rezultātu lasīšana",

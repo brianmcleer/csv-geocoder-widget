@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "แผนที่จะเลื่อนจุด เมื่อภูมิศาสตร์เสร็จสิ้น",
         helpLayer5: "กด Gocode อีกครั้ง โดยแทนที่เลเยอร์จากการกระทําล่าสุดของคุณ ดังนั้นแผนที่จะไม่เติมข้อมูลเมื่อคุณทําการแก้ไขแฟ้มแล้วลองใหม่อีกครั้ง",
         helpLayer5Keep: "กด Gocode อีกครั้งเพิ่มชั้นอื่น ๆ ด้านข้างหนึ่งหมายเลข (2) (3) และอื่น ๆ",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "ลบออกจากแผนที่ เอาชั้นออกอีกครั้ง ไม่ ต้อง สงสัย: มัน ทํา ให้ โครง สร้าง ของ ร่าง กาย ว่าง เปล่า และ ปล่อย ชั้น ของ คุณ ไว้ ตาม ลําพัง.",
         helpLayer7: "ชั้นจะยาวตราบใดที่แอพยังคงเปิด ปิดแท็บแล้วจะหายไป ดังนั้นใช้ 4 ส่งออกหากคุณต้องการที่จะเก็บมันไว้",
         helpResultsTitle: "การ อ่าน ผล",

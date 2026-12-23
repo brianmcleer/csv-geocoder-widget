@@ -1,9 +1,13 @@
-import { React, jsx, Immutable } from 'jimu-core'
+import { React, jsx, Immutable, DataSourceTypes, JimuFieldType, EsriFieldType } from 'jimu-core'
 import { MapWidgetSelector } from 'jimu-ui/advanced/setting-components'
 
 import { type IMConfig, type Config, type SymbolConfig, DEFAULT_CONFIG } from '../config'
 import { hooks as __exbI18nHooks } from 'jimu-core';
 import __exbI18nMessages from './translations/default';
+import {
+    resultsAsDataEnabled, outputDataSourceId,
+    FIELD_OBJECTID, FIELD_ROW, FIELD_ADDRESS, FIELD_MATCH, FIELD_SCORE
+} from '../runtime/utils/result-records'
 
 
 /**
@@ -78,6 +82,38 @@ const Setting = (props: SettingProps): React.ReactElement => {
     // Every input gets an id its label points at, so screen readers announce
     // the label when the field takes focus.
     const fid = (name: string): string => `csvg-${id}-${name}`
+
+    // Geocoded points as data: the output data source exists only while the box is ticked.
+    const resultOutputDataSources = (): any[] => {
+        const field = (name: string, alias: string, type: any, esriType: any): any => ({ jimuName: name, name, alias, type, esriType })
+        const dsId = outputDataSourceId(id)
+        const label = `${String(props.label || 'CSV Geocoder')} (${t('dataPoints')})`
+        return [{
+            id: dsId,
+            type: DataSourceTypes.FeatureLayer,
+            label,
+            originDataSources: [],
+            isOutputFromWidget: true,
+            isDataInDataSourceInstance: false,
+            geometryType: 'esriGeometryPoint',
+            layerId: dsId + '__layer',
+            schema: {
+                label,
+                idField: FIELD_OBJECTID,
+                fields: {
+                    [FIELD_OBJECTID]: field(FIELD_OBJECTID, 'ObjectID', JimuFieldType.Number, EsriFieldType.OID),
+                    [FIELD_ROW]: field(FIELD_ROW, t('fieldRow'), JimuFieldType.Number, EsriFieldType.Integer),
+                    [FIELD_ADDRESS]: field(FIELD_ADDRESS, t('fieldAddress'), JimuFieldType.String, EsriFieldType.String),
+                    [FIELD_MATCH]: field(FIELD_MATCH, t('fieldMatch'), JimuFieldType.String, EsriFieldType.String),
+                    [FIELD_SCORE]: field(FIELD_SCORE, t('fieldScore'), JimuFieldType.Number, EsriFieldType.Double)
+                }
+            }
+        }]
+    }
+    const setResultsAsData = (on: boolean): void => {
+        const base = config ?? Immutable(DEFAULT_CONFIG)
+        onSettingChange({ id, config: base.set('publishResultsAsData' as any, on) }, on ? resultOutputDataSources() : [])
+    }
 
     const onMapWidgetSelected = (ids: string[]): void => {
         onSettingChange({ id, useMapWidgetIds: ids })
@@ -230,6 +266,20 @@ const Setting = (props: SettingProps): React.ReactElement => {
                         {t('replacePreviousLayer')}
                         <span style={hint}>
                             {t('offEveryRunAddsAnotherLayer')}
+                        </span>
+                    </span>
+                </label>
+
+                <label style={{ ...lab, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
+                    <input
+                        type='checkbox'
+                        checked={resultsAsDataEnabled(config)}
+                        onChange={e => { setResultsAsData(e.target.checked) }}
+                    />
+                    <span>
+                        {t('resultsAsData')}
+                        <span style={hint}>
+                            {t('resultsAsDataHint')}
                         </span>
                     </span>
                 </label>

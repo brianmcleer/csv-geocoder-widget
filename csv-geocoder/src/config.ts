@@ -55,6 +55,12 @@ export interface Config {
    * False: every run adds another layer, numbered "(2)", "(3)" and so on.
    */
   replacePreviousLayer: boolean
+  /**
+   * True: the matched points of the last run are also published as an output
+   * data source with fixed fields, so a Table, List or Chart can be set up in
+   * the builder ahead of time. Off unless set.
+   */
+  publishResultsAsData?: boolean
 }
 
 export type IMConfig = ImmutableObject<Config>

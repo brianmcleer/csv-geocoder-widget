@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Die Karte bewegt sich, um die Punkte zu passen, wenn Geocoding beendet ist.",
         helpLayer5: "Durch erneutes Drücken von Geocode wird die Ebene Ihres letzten Durchlaufs ersetzt, sodass sich die Karte nicht füllt, während Sie eine Datei reparieren und erneut versuchen.",
         helpLayer5Keep: "Durch Drücken von Geocode wird eine weitere Schicht neben der ersten hinzugefügt, die nummeriert ist (2), (3) und so weiter.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Entfernen von der Karte nimmt die Schicht wieder ab. Clear nicht: Es leert die Form und lässt Ihre Schichten in Ruhe.",
         helpLayer7: "Die Schicht hält so lange, wie die App geöffnet bleibt. Schließen Sie den Tab und es ist weg, also verwenden Sie 4. Exportieren Sie, wenn Sie es behalten müssen.",
         helpResultsTitle: "Lesen der Ergebnisse",

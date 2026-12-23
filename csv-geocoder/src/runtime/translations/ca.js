@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "El mapa es mou per ajustar els punts en finalitzar la geoconditació.",
         helpLayer5: "En prémer el codi Geo torna a substituir la capa des de l' última execució, de manera que el mapa no s' omple mentre solucioneu un fitxer i torneu a provar.",
         helpLayer5Keep: "Prémer Geocode de nou afegeix una altra capa al costat de la primera, numerada (2), (3) i així successivament.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Elimina del mapa, torna a treure la capa. Netejar no ho fa: empusa el formulari i deixa les capes soles.",
         helpLayer7: "La capa dura mentre l'aplicació es manté oberta. Tanca la pestanya i s' ha anat, així que utilitza 4. Exporta si cal.",
         helpResultsTitle: "S' estan llegint els resultats",

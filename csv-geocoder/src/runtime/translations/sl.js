@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Zemljevid se premika, da bi ustrezal točkam, ko se geokodiranje konča.",
         helpLayer5: "Pritisnite Geocode znova nadomesti plast iz vašega zadnjega zagona, tako da se zemljevid ne napolni, medtem ko popravljate datoteko in poskusite znova.",
         helpLayer5Keep: "Pritisniti Geocode ponovno doda še en sloj poleg prvega, oštevilčen (2), (3) in tako naprej.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Odstrani z zemljevida spet odstrani plast. Jasno ne: izprazni obliko in pusti vaše plasti same.",
         helpLayer7: "Plast traja, dokler aplikacija ostane odprta. Zaprite zavihek in ga ni več, zato uporabite 4. Izvozite, če ga morate obdržati.",
         helpResultsTitle: "Branje rezultatov",

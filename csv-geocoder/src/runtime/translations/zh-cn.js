@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "地图在地理编码完成后移动以适应点.",
         helpLayer5: "按 Geocode 再次替换您上次运行时的图层, 因此在您修复文件并再次尝试时地图不会填充 。",
         helpLayer5Keep: "按Geocode再次在第一层外加一层,编号为(2),(3)等.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "从地图上移除会再次使图层脱落 。 清晰不是:它使表层变得空虚,让你的层层变得孤独.",
         helpLayer7: "只要应用程序保持开放,层层就会持续. 关闭标签,它就不见了,所以使用4。 需要保存时导出 。",
         helpResultsTitle: "阅读结果",

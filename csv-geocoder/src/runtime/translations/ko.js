@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "지도는 geocoding 끝일 때 점에 맞출 것이다.",
         helpLayer5: "Geocode를 다시 눌러 마지막 실행에서 레이어를 교체, 그래서지도는 파일을 수정하고 다시 시도하는 동안 채워지지 않습니다.",
         helpLayer5Keep: "Geocode를 다시 눌러 첫 번째, 번호 (2), (3) 등 다른 층을 추가합니다.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "지도에서 제거는 다시 층을 걸립니다. Clear does not: 그것은 양식을 구하고 혼자 레이어를 나눕니다.",
         helpLayer7: "레이어는 앱이 열리기 때문에 지속됩니다. 탭을 닫고 갔다, 그래서 사용 4. 그것을 지키는 경우에 수출.",
         helpResultsTitle: "결과 읽기",

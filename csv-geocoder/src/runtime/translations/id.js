@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Peta bergerak untuk menyesuaikan poin ketika geocoding selesai.",
         helpLayer5: "Menekan Geocode lagi menggantikan lapisan dari run terakhir Anda, sehingga peta tidak mengisi saat Anda memperbaiki berkas dan mencoba lagi.",
         helpLayer5Keep: "Menekan Geocode lagi menambah lapisan lain di samping yang pertama, bernomor (2), (3) dan seterusnya.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Hapus dari peta mengambil lapisan lagi. Jelas tidak: kosong bentuk dan meninggalkan lapisan Anda saja.",
         helpLayer7: "Lapisan berlangsung selama aplikasi tetap terbuka. Tutup tab dan itu hilang, jadi gunakan 4. Ekspor jika Anda perlu untuk menyimpannya.",
         helpResultsTitle: "Membaca hasil",

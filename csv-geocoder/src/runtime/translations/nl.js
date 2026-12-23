@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "De kaart beweegt om de punten te passen wanneer geocoding eindigt.",
         helpLayer5: "Door Geocode opnieuw in te drukken wordt de laag vervangen door je laatste run, zodat de kaart niet vult terwijl je een bestand repareert en opnieuw probeert.",
         helpLayer5Keep: "Het indrukken van Geocode voegt weer een andere laag naast de eerste, genummerd (2), (3) enzovoort.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Verwijderen van de kaart neemt de laag weer uit. Duidelijk doet dat niet: het leegt de vorm en laat je lagen met rust.",
         helpLayer7: "De laag duurt zolang de app open blijft. Sluit het tabblad en het is weg, dus gebruik 4. Exporteer als je het wilt houden.",
         helpResultsTitle: "De resultaten lezen",

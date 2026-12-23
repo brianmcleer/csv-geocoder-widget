@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Harta se mișcă pentru a se potrivi punctelor atunci când geocodarea se termină.",
         helpLayer5: "Apăsarea Geocode înlocuiește din nou stratul de la ultima rula, astfel încât harta nu se umple în timp ce fixați un fișier și încercați din nou.",
         helpLayer5Keep: "Apăsaţi din nou Geocode adaugă un alt strat lângă primul, numerotat (2), (3) şi aşa mai departe.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Scoateţi de pe hartă din nou stratul. Clar nu: se golește forma și lasă straturile în pace.",
         helpLayer7: "Stratul durează atâta timp cât aplicația rămâne deschisă. Închide fila și este plecat, deci utilizați 4. Exportă dacă trebuie să-l păstrezi.",
         helpResultsTitle: "Citirea rezultatelor",

@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Kaart liigub geokodeerimise lõpetamisel punktidele vastavaks.",
         helpLayer5: "Vajutades uuesti Geocode'i, asendatakse kiht eelmisest tööst, nii et kaart ei täida faili parandamise ja uuesti proovimise ajal.",
         helpLayer5Keep: "Geokoodi vajutamine lisab esimese kõrvale veel ühe kihi, nummerdatud (2), (3) jne.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Eemalda kaardilt võtab kihi uuesti maha. Selge ei ole: see tühjendab vormi ja jätab oma kihid üksi.",
         helpLayer7: "Kiht kestab nii kaua, kui rakendus jääb avatuks. Sulgege vahekaart ja see on kadunud, nii et kasutage 4. Ekspordi, kui sul on vaja see alles jätta.",
         helpResultsTitle: "Tulemuste lugemine",

@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "A térkép mozgatja, hogy illeszkedjen a pontokat, amikor a geocoding befejeződik.",
         helpLayer5: "A Geocode nyomása ismét helyettesíti a réteget az utolsó futásból, így a térkép nem tölti ki, amíg megjavítja a fájlt, és próbálja újra.",
         helpLayer5Keep: "A Geocode nyomása újabb réteget ad az első mellé, számozva (2), (3) és így tovább.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "A térkép eltávolítása ismét leveszi a réteget. A tiszta nem: kiüríti a formát, és békén hagyja a rétegeket.",
         helpLayer7: "A réteg addig tart, amíg az alkalmazás nyitva marad. Zárja be a lapot, és eltűnt, így használja a 4. Exportálj, ha meg akarod tartani.",
         helpResultsTitle: "Az eredmények olvasása",

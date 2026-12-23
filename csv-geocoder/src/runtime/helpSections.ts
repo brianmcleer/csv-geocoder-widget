@@ -17,6 +17,8 @@ export interface HelpFeatures {
   replaceLayer: boolean
   /** The app is pointed at Esri's world locator, which spends credits. */
   worldLocator: boolean
+  /** Geocoded points as data is on in settings. */
+  resultsAsData?: boolean
 }
 
 type T = (id: string, values?: Record<string, string>) => string
@@ -58,6 +60,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
             t('helpLayer1'),
             t('helpLayer2'),
             t('helpLayer3'),
+            ...when(f.resultsAsData === true, 'helpLayerData'),
             ...when(f.zoomToResults, 'helpLayer4'),
             t(f.replaceLayer ? 'helpLayer5' : 'helpLayer5Keep'),
             t('helpLayer6'),

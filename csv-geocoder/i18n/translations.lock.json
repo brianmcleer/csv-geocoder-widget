@@ -3,8 +3,8 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "f3f0b43c0635",
-      "keys": 210,
+      "en": "e44008badd7d",
+      "keys": 211,
       "hashes": {
         "_widgetLabel": "b358ed6f0f9d",
         "chooseFile": "74b1d89d8525",
@@ -51,6 +51,7 @@
         "helpLayer4": "e086a66cdb76",
         "helpLayer5": "1d84b5444e70",
         "helpLayer5Keep": "4b5f29dffc8f",
+        "helpLayerData": "3cd4d592f670",
         "helpLayer6": "fe1381b21ad9",
         "helpLayer7": "3d135d5521ad",
         "helpResultsTitle": "68993609ed8d",
@@ -219,7 +220,7 @@
       },
       "locales": {
         "ar": {
-          "file": "759aea560163",
+          "file": "880aae118ad2",
           "counts": {
             "esri": 20,
             "esri-check": 1,
@@ -228,7 +229,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -1179,7 +1180,7 @@
           }
         },
         "bg": {
-          "file": "2fc0b84d3f59",
+          "file": "09c3ea2d1b46",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -1188,7 +1189,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -2134,7 +2135,7 @@
           }
         },
         "bs": {
-          "file": "7cf4d9076dd9",
+          "file": "2a39d31408ce",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -2143,7 +2144,7 @@
             "existing": 0,
             "machine": 186,
             "stale": 0,
-            "missing": 2
+            "missing": 3
           },
           "entries": {
             "_widgetLabel": {
@@ -3079,7 +3080,7 @@
           }
         },
         "ca": {
-          "file": "f386e3578581",
+          "file": "b6ec4c18dc10",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -3088,7 +3089,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -4034,7 +4035,7 @@
           }
         },
         "cs": {
-          "file": "482ae4041f42",
+          "file": "571e78c2aa3d",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -4043,7 +4044,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -4989,7 +4990,7 @@
           }
         },
         "da": {
-          "file": "b27629f77b39",
+          "file": "1f64ff0f16d3",
           "counts": {
             "esri": 19,
             "esri-check": 2,
@@ -4998,7 +4999,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -5949,7 +5950,7 @@
           }
         },
         "de": {
-          "file": "b71daf870e47",
+          "file": "040d6b232f22",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -5958,7 +5959,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -6904,7 +6905,7 @@
           }
         },
         "el": {
-          "file": "9084ef261c41",
+          "file": "8c867dedaed9",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -6913,7 +6914,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -7859,7 +7860,7 @@
           }
         },
         "es": {
-          "file": "786671cbba07",
+          "file": "97d80e0f7ce0",
           "counts": {
             "esri": 20,
             "esri-check": 1,
@@ -7868,7 +7869,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -8819,7 +8820,7 @@
           }
         },
         "et": {
-          "file": "59ce49691be9",
+          "file": "117ad205c596",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -8828,7 +8829,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -9774,7 +9775,7 @@
           }
         },
         "fi": {
-          "file": "804547660247",
+          "file": "4097101cf9a0",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -9783,7 +9784,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -10729,7 +10730,7 @@
           }
         },
         "fr": {
-          "file": "6aaf1a9c23d3",
+          "file": "71485fdcb423",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -10738,7 +10739,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -11684,7 +11685,7 @@
           }
         },
         "he": {
-          "file": "214e3360d4d4",
+          "file": "12be156f355b",
           "counts": {
             "esri": 19,
             "esri-check": 2,
@@ -11693,7 +11694,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -12644,7 +12645,7 @@
           }
         },
         "hr": {
-          "file": "8e9f3ee65d20",
+          "file": "837dc93c93b5",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -12653,7 +12654,7 @@
             "existing": 0,
             "machine": 187,
             "stale": 0,
-            "missing": 1
+            "missing": 2
           },
           "entries": {
             "_widgetLabel": {
@@ -13594,7 +13595,7 @@
           }
         },
         "hu": {
-          "file": "cb0ce1f9dfe9",
+          "file": "98259c6bf60e",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -13603,7 +13604,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -14549,7 +14550,7 @@
           }
         },
         "id": {
-          "file": "3dcd78428dbe",
+          "file": "84270909c750",
           "counts": {
             "esri": 19,
             "esri-check": 1,
@@ -14558,7 +14559,7 @@
             "existing": 0,
             "machine": 190,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -15514,7 +15515,7 @@
           }
         },
         "it": {
-          "file": "14d54c4e3edd",
+          "file": "f4f65acd973b",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -15523,7 +15524,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -16469,7 +16470,7 @@
           }
         },
         "ja": {
-          "file": "dd9468211770",
+          "file": "5d0f260f59d3",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -16478,7 +16479,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -17424,7 +17425,7 @@
           }
         },
         "ko": {
-          "file": "9439248b6be9",
+          "file": "ece9b8186fa2",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -17433,7 +17434,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -18379,7 +18380,7 @@
           }
         },
         "lt": {
-          "file": "8266d6033810",
+          "file": "4653bf8b7d89",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -18388,7 +18389,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -19334,7 +19335,7 @@
           }
         },
         "lv": {
-          "file": "62848fc6589e",
+          "file": "82774d85baec",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -19343,7 +19344,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -20289,7 +20290,7 @@
           }
         },
         "no": {
-          "file": "f6c29e1fb8f1",
+          "file": "7f660f7930b1",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -20298,7 +20299,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -21244,7 +21245,7 @@
           }
         },
         "nl": {
-          "file": "36785eba0bfa",
+          "file": "119a2c916194",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -21253,7 +21254,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -22199,7 +22200,7 @@
           }
         },
         "pl": {
-          "file": "4ec2f85f8639",
+          "file": "d9cfc9dba781",
           "counts": {
             "esri": 19,
             "esri-check": 2,
@@ -22208,7 +22209,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -23159,7 +23160,7 @@
           }
         },
         "pt-br": {
-          "file": "84e516fa2578",
+          "file": "d4d41b61f2f5",
           "counts": {
             "esri": 20,
             "esri-check": 2,
@@ -23168,7 +23169,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -24114,7 +24115,7 @@
           }
         },
         "pt-pt": {
-          "file": "cf01a515ebc1",
+          "file": "ea3bc55169d9",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -24123,7 +24124,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -25069,7 +25070,7 @@
           }
         },
         "ro": {
-          "file": "fbb9018d53db",
+          "file": "5bf7ab720343",
           "counts": {
             "esri": 20,
             "esri-check": 1,
@@ -25078,7 +25079,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -26029,7 +26030,7 @@
           }
         },
         "ru": {
-          "file": "c547e4ab0939",
+          "file": "11bc890c1ad4",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -26038,7 +26039,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -26984,7 +26985,7 @@
           }
         },
         "sk": {
-          "file": "511c1e94a09e",
+          "file": "f4c617332188",
           "counts": {
             "esri": 19,
             "esri-check": 2,
@@ -26993,7 +26994,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -27944,7 +27945,7 @@
           }
         },
         "sl": {
-          "file": "fb0e6a4b472d",
+          "file": "9715433a79a5",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -27953,7 +27954,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -28899,7 +28900,7 @@
           }
         },
         "sr": {
-          "file": "439cd6a99113",
+          "file": "8a9ef0257582",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -28908,7 +28909,7 @@
             "existing": 0,
             "machine": 187,
             "stale": 0,
-            "missing": 1
+            "missing": 2
           },
           "entries": {
             "_widgetLabel": {
@@ -29849,7 +29850,7 @@
           }
         },
         "sv": {
-          "file": "bb91c97c1c6b",
+          "file": "6c76a43d92e5",
           "counts": {
             "esri": 20,
             "esri-check": 1,
@@ -29858,7 +29859,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -30809,7 +30810,7 @@
           }
         },
         "th": {
-          "file": "538e6c04eb1a",
+          "file": "b3ee6c7d093c",
           "counts": {
             "esri": 19,
             "esri-check": 2,
@@ -30818,7 +30819,7 @@
             "existing": 0,
             "machine": 189,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -31769,7 +31770,7 @@
           }
         },
         "tr": {
-          "file": "67e5f8322ce4",
+          "file": "07658b301723",
           "counts": {
             "esri": 19,
             "esri-check": 3,
@@ -31778,7 +31779,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -32724,7 +32725,7 @@
           }
         },
         "zh-cn": {
-          "file": "14a637cc7297",
+          "file": "79d68f14fbcf",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -32733,7 +32734,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -33679,7 +33680,7 @@
           }
         },
         "uk": {
-          "file": "ad330d78fb04",
+          "file": "dfc0b18d2c97",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -33688,7 +33689,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -34634,7 +34635,7 @@
           }
         },
         "vi": {
-          "file": "a993e8e9b259",
+          "file": "f8f8209d89cd",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -34643,7 +34644,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -35589,7 +35590,7 @@
           }
         },
         "zh-hk": {
-          "file": "7f02acb6cc64",
+          "file": "4ef80092c649",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -35598,7 +35599,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -36544,7 +36545,7 @@
           }
         },
         "zh-tw": {
-          "file": "7f02acb6cc64",
+          "file": "4ef80092c649",
           "counts": {
             "esri": 21,
             "esri-check": 1,
@@ -36553,7 +36554,7 @@
             "existing": 0,
             "machine": 188,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -37501,8 +37502,8 @@
       }
     },
     "setting": {
-      "en": "620fd7f60d5c",
-      "keys": 30,
+      "en": "796d44cd96c8",
+      "keys": 37,
       "hashes": {
         "sectionMap": "ab478f3efc84",
         "sectionGeocoder": "dd357776e832",
@@ -37520,6 +37521,13 @@
         "zoomToResults": "710f5f3be7e4",
         "layerTitle": "c4d21ef23da1",
         "replacePreviousLayer": "45783533e8e1",
+        "resultsAsData": "c68265ca3062",
+        "resultsAsDataHint": "38912bd0bb33",
+        "dataPoints": "c25b6998f75d",
+        "fieldRow": "ba2ebac99a78",
+        "fieldAddress": "d70f93df5e8f",
+        "fieldMatch": "2aeb87879102",
+        "fieldScore": "4b38ea107583",
         "connectToAMapWidget": "d14df08cb278",
         "minimumMatchScore0To100": "1a2005d6408d",
         "separateColumns": "81eb49b8a57c",
@@ -37537,16 +37545,16 @@
       },
       "locales": {
         "ar": {
-          "file": "dbcc21cf80d9",
+          "file": "73c23e8e0e6d",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -37619,6 +37627,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "النتيجة",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "\"إتصل بـ \"ماب ويدج",
               "src": "machine",
@@ -37677,16 +37690,16 @@
           }
         },
         "bg": {
-          "file": "3008bcf1b845",
+          "file": "a9a9881c2632",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -37754,6 +37767,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Съвпадение на резултата",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Свързване към джаджа карта",
               "src": "machine",
@@ -37812,16 +37830,16 @@
           }
         },
         "bs": {
-          "file": "13da65c15ddf",
+          "file": "3e888430fb57",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -37889,6 +37907,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Meč rezultat",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Spoji se na grafički element mape",
               "src": "machine",
@@ -37947,16 +37970,16 @@
           }
         },
         "ca": {
-          "file": "415489ec2ee2",
+          "file": "1af9cdb4cbfe",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38024,6 +38047,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Coincidència de puntuació",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Connecta a un estri de mapa",
               "src": "machine",
@@ -38082,16 +38110,16 @@
           }
         },
         "cs": {
-          "file": "4b76ed2ff43b",
+          "file": "98cebe47c0e6",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38159,6 +38187,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Shoda skóre",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Připojení k widgetu mapy",
               "src": "machine",
@@ -38217,16 +38250,16 @@
           }
         },
         "da": {
-          "file": "bfc43471395a",
+          "file": "ac73c370bb51",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38294,6 +38327,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match- score",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Tilslut til en kortkontrol",
               "src": "machine",
@@ -38352,16 +38390,16 @@
           }
         },
         "de": {
-          "file": "322f68b6fa4c",
+          "file": "8c499eb08a88",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38429,6 +38467,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match-Score",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Verbinden Sie sich mit einem Map Widget",
               "src": "machine",
@@ -38487,16 +38530,16 @@
           }
         },
         "el": {
-          "file": "9ac670c691cc",
+          "file": "0bcc36a90978",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38564,6 +38607,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Βαθμολογία αντιστοιχίας",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Σύνδεση σε ένα γραφικό συστατικό χάρτη",
               "src": "machine",
@@ -38622,16 +38670,16 @@
           }
         },
         "es": {
-          "file": "602a14bae20b",
+          "file": "6191dafb5fce",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38699,6 +38747,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Marca de partido",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Conectarse a un widget de mapa",
               "src": "machine",
@@ -38757,16 +38810,16 @@
           }
         },
         "et": {
-          "file": "e2e53944fed7",
+          "file": "3ece1d227b79",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38834,6 +38887,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Matši tulemus",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Ühendumine kaardividinaga",
               "src": "machine",
@@ -38892,16 +38950,16 @@
           }
         },
         "fi": {
-          "file": "ad0b25f1acc3",
+          "file": "bcd49c20c727",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -38969,6 +39027,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Ottelupisteet",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Yhdistä karttaelementtiin",
               "src": "machine",
@@ -39027,16 +39090,16 @@
           }
         },
         "fr": {
-          "file": "28b372fb0a40",
+          "file": "54d6fdac0ae1",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39104,6 +39167,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Correspondance",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Connexion à un widget Map",
               "src": "machine",
@@ -39162,16 +39230,16 @@
           }
         },
         "he": {
-          "file": "ca2ef81180de",
+          "file": "47968dc0e35f",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39244,6 +39312,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "עקבו",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "צור קשר עם Map widget",
               "src": "machine",
@@ -39302,16 +39375,16 @@
           }
         },
         "hr": {
-          "file": "4e1eb568458f",
+          "file": "9bfe2f2e8bc3",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39379,6 +39452,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Rezultat poklapanja",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Spoji se na widget mape",
               "src": "machine",
@@ -39437,16 +39515,16 @@
           }
         },
         "hu": {
-          "file": "a12e852cfe52",
+          "file": "31d9e939d519",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39514,6 +39592,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match pontszám",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Csatlakozás egy térképhez",
               "src": "machine",
@@ -39572,16 +39655,16 @@
           }
         },
         "id": {
-          "file": "984818670026",
+          "file": "73305dbd2cd4",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39649,6 +39732,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Nilai kecocokan",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Menyambung ke widget Peta",
               "src": "machine",
@@ -39707,16 +39795,16 @@
           }
         },
         "it": {
-          "file": "d5e1912703e1",
+          "file": "b1a18a4d4cc7",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39784,6 +39872,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Punteggio partita",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Collegarsi a un widget Mappa",
               "src": "machine",
@@ -39842,16 +39935,16 @@
           }
         },
         "ja": {
-          "file": "cacc6030d8f8",
+          "file": "093a3979e9bc",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -39924,6 +40017,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "マッチスコア",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "マップウィジェットに接続する",
               "src": "machine",
@@ -39982,16 +40080,16 @@
           }
         },
         "ko": {
-          "file": "f90196853f62",
+          "file": "0babb6479a0f",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40064,6 +40162,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "경기 점수",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Map 위젯에 연결",
               "src": "machine",
@@ -40122,16 +40225,16 @@
           }
         },
         "lt": {
-          "file": "0d472ec6ffa5",
+          "file": "285a2237d378",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40199,6 +40302,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Atitikimo balas",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Prisijungti prie Žemėlapio valdiklio",
               "src": "machine",
@@ -40257,16 +40365,16 @@
           }
         },
         "lv": {
-          "file": "3e7bff617f2d",
+          "file": "f281e4cc0e83",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40334,6 +40442,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Sakritība",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Savienoties ar kartes sīkrīku",
               "src": "machine",
@@ -40392,16 +40505,16 @@
           }
         },
         "no": {
-          "file": "cae05c590592",
+          "file": "60605e1aa116",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40469,6 +40582,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match score",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Koble til en kart widget",
               "src": "machine",
@@ -40527,16 +40645,16 @@
           }
         },
         "nl": {
-          "file": "845d01b34a54",
+          "file": "252a4761eff9",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40604,6 +40722,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match score",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Verbinden met een kaartwidget",
               "src": "machine",
@@ -40662,16 +40785,16 @@
           }
         },
         "pl": {
-          "file": "c034dba28385",
+          "file": "5cfe6182a851",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40739,6 +40862,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Wynik meczu",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Połącz się z widżetem mapy",
               "src": "machine",
@@ -40797,16 +40925,16 @@
           }
         },
         "pt-br": {
-          "file": "719d19a59275",
+          "file": "49c3c0ad8666",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -40874,6 +41002,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Pontuação de jogo",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Conecte-se a um widget de mapas",
               "src": "machine",
@@ -40932,16 +41065,16 @@
           }
         },
         "pt-pt": {
-          "file": "85db3c56d1f6",
+          "file": "26bd333e830d",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41009,6 +41142,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Pontuação de correspondência",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Ligar a um elemento do Mapa",
               "src": "machine",
@@ -41067,16 +41205,16 @@
           }
         },
         "ro": {
-          "file": "d0db1312a3d6",
+          "file": "da1a1b40f49a",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41144,6 +41282,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Scor meci",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Conectează la un widget hartă",
               "src": "machine",
@@ -41202,16 +41345,16 @@
           }
         },
         "ru": {
-          "file": "1c790dd2f4df",
+          "file": "011d2a5226f1",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41279,6 +41422,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "счет матча",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Подключение к виджету карты",
               "src": "machine",
@@ -41337,16 +41485,16 @@
           }
         },
         "sk": {
-          "file": "8c48988d2ea3",
+          "file": "94c5a689b8a2",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41414,6 +41562,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Skóre zápasu",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Pripojiť sa k prvku mapy",
               "src": "machine",
@@ -41472,16 +41625,16 @@
           }
         },
         "sl": {
-          "file": "f7b0c7ef6580",
+          "file": "a57763514559",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41549,6 +41702,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Rezultat tekme",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Povežite se na gradnik zemljevida",
               "src": "machine",
@@ -41607,16 +41765,16 @@
           }
         },
         "sr": {
-          "file": "dc0662a4264f",
+          "file": "c1f680b02f72",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41684,6 +41842,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Meè rezultat.",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Povežite se na grafički element mape",
               "src": "machine",
@@ -41742,16 +41905,16 @@
           }
         },
         "sv": {
-          "file": "5bbcce995893",
+          "file": "c2c072417398",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41819,6 +41982,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match score",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Anslut till en karta widget",
               "src": "machine",
@@ -41877,16 +42045,16 @@
           }
         },
         "th": {
-          "file": "dec43f9af573",
+          "file": "f0791e6afc87",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -41959,6 +42127,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "ตรงกับคะแนน",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "เชื่อมต่อไปยังวิดเจ็ตของแผนที่",
               "src": "machine",
@@ -42017,16 +42190,16 @@
           }
         },
         "tr": {
-          "file": "3acc6013c8ba",
+          "file": "4f5816e9c42e",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -42094,6 +42267,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Match puan puan",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Bir Map widget'a bağlan",
               "src": "machine",
@@ -42152,16 +42330,16 @@
           }
         },
         "zh-cn": {
-          "file": "a6a866525eac",
+          "file": "727946fe6cbc",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -42234,6 +42412,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "匹配分数",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "连接到地图部件",
               "src": "machine",
@@ -42292,16 +42475,16 @@
           }
         },
         "uk": {
-          "file": "a6a01278bf06",
+          "file": "d674a91245b9",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -42369,6 +42552,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Рейтинг",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Підключення до віджету карти",
               "src": "machine",
@@ -42427,16 +42615,16 @@
           }
         },
         "vi": {
-          "file": "501200a86dad",
+          "file": "0bd8788de098",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 24,
+            "machine": 25,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -42504,6 +42692,11 @@
               "src": "machine",
               "h": "45783533e8e1"
             },
+            "fieldScore": {
+              "t": "Điểm khớp",
+              "src": "machine",
+              "h": "4b38ea107583"
+            },
             "connectToAMapWidget": {
               "t": "Kết nối đến một ô điều khiển sơ đồ",
               "src": "machine",
@@ -42562,16 +42755,16 @@
           }
         },
         "zh-hk": {
-          "file": "2d12f09d3c8d",
+          "file": "a5e1344d8356",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -42643,6 +42836,11 @@
               "t": "在新執行中取代上層",
               "src": "machine",
               "h": "45783533e8e1"
+            },
+            "fieldScore": {
+              "t": "符合分數",
+              "src": "machine",
+              "h": "4b38ea107583"
             },
             "connectToAMapWidget": {
               "t": "連接到地圖元件",
@@ -42702,16 +42900,16 @@
           }
         },
         "zh-tw": {
-          "file": "2d12f09d3c8d",
+          "file": "a5e1344d8356",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 25,
+            "machine": 26,
             "stale": 0,
-            "missing": 0
+            "missing": 5
           },
           "entries": {
             "sectionBehaviour": {
@@ -42783,6 +42981,11 @@
               "t": "在新執行中取代上層",
               "src": "machine",
               "h": "45783533e8e1"
+            },
+            "fieldScore": {
+              "t": "符合分數",
+              "src": "machine",
+              "h": "4b38ea107583"
             },
             "connectToAMapWidget": {
               "t": "連接到地圖元件",

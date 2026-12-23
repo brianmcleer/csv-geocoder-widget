@@ -78,3 +78,10 @@ declare module '@mapbox/shp-write' {
   const _default: { zip: typeof zip }
   export default _default
 }
+
+// Used by Geocoded points as data (output data source). The master shim does
+// not list the field type enums.
+declare module 'jimu-core' {
+    export const JimuFieldType: any
+    export const EsriFieldType: any
+}

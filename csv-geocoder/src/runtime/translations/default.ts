@@ -55,6 +55,7 @@ export default {
   helpLayer4: 'The map moves to fit the points when geocoding finishes.',
   helpLayer5: 'Pressing Geocode again replaces the layer from your last run, so the map does not fill up while you fix a file and try again.',
   helpLayer5Keep: 'Pressing Geocode again adds another layer beside the first one, numbered (2), (3) and so on.',
+  helpLayerData: 'If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.',
   helpLayer6: 'Remove from map takes the layer off again. Clear does not: it empties the form and leaves your layers alone.',
   helpLayer7: 'The layer lasts as long as the app stays open. Close the tab and it is gone, so use 4. Export if you need to keep it.',
 

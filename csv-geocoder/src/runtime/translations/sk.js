@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Mapa sa pohybuje prispôsobiť body, keď geokódovanie končí.",
         helpLayer5: "Stlačením Geocode opäť nahradíte vrstvu z vášho posledného spustenia, takže mapa sa nevyplní, kým opravíte súbor a skúste to znova.",
         helpLayer5Keep: "Stlačením Geocode opäť pridá ďalšiu vrstvu vedľa prvého, číslovaného (2), (3) a tak ďalej.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Odstrániť z mapy znovu odlepí vrstvu. Jasné nie: vyprázdňuje formu a ponecháva vaše vrstvy samé.",
         helpLayer7: "Vrstva trvá tak dlho, kým je aplikácia otvorená. Zatvorte kartu a je preč, tak použite 4. Exportovať, ak si to chcete nechať.",
         helpResultsTitle: "Čítanie výsledkov",

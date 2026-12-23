@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "Mapa przesuwa się, aby dopasować punkty po zakończeniu geokodowania.",
         helpLayer5: "Naciśnięcie Geocode ponownie zastępuje warstwę z ostatniego uruchomienia, więc mapa nie wypełnia się podczas naprawiania pliku i spróbuj ponownie.",
         helpLayer5Keep: "Naciśnięcie Geocode ponownie dodaje kolejną warstwę obok pierwszej, numerowane (2), (3) i tak dalej.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Usunięcie z mapy ponownie zdejmuje warstwę. Czyste nie: Opróżnia formę i pozostawia warstwy w spokoju.",
         helpLayer7: "Warstwa trwa tak długo, jak długo aplikacja pozostaje otwarta. Zamknij kartę i nie ma jej, więc użyj 4. Eksportuj, jeśli chcesz.",
         helpResultsTitle: "Czytanie wyników",

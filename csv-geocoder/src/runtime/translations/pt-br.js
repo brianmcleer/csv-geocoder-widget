@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "O mapa se move para se encaixar nos pontos quando a geocodificação termina.",
         helpLayer5: "Pressionando Geocode novamente substitui a camada de sua última execução, para que o mapa não se encha enquanto você conserta um arquivo e tenta novamente.",
         helpLayer5Keep: "Pressionando Geocode novamente adiciona outra camada ao lado da primeira, numerada (2), (3) e assim por diante.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Remover do mapa tira a camada de novo. Não é claro: esvazia a forma e deixa suas camadas sozinhas.",
         helpLayer7: "A camada dura enquanto o aplicativo ficar aberto. Feche a conta e ela se foi, então use 4. Exportar se precisar ficar com ele.",
         helpResultsTitle: "Lendo os resultados.",

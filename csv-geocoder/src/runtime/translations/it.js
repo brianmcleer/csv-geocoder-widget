@@ -48,6 +48,7 @@ System.register([], function (e) {
         helpLayer4: "La mappa si muove per adattarsi ai punti quando la geocodifica finisce.",
         helpLayer5: "Premere nuovamente Geocode sostituisce lo strato dall'ultima corsa, quindi la mappa non si riempie mentre si corregge un file e riprova.",
         helpLayer5Keep: "Premere nuovamente Geocode aggiunge un altro strato accanto al primo, numerato (2), (3) e così via.",
+        helpLayerData: "If this app has a table, list or chart for geocoded points, it fills with the matched points of your last run. Remove from map empties it.",
         helpLayer6: "Rimuovere dalla mappa toglie lo strato di nuovo. Clear non: svuota la forma e lascia i tuoi strati da solo.",
         helpLayer7: "Lo strato dura finché l'app rimane aperta. Chiudi la scheda e non c'è più, quindi usa 4. Esporta se devi tenerlo.",
         helpResultsTitle: "Leggere i risultati",
