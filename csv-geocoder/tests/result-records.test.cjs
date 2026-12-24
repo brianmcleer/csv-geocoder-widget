@@ -95,5 +95,6 @@ test('manifest, package and lock versions agree and the changelog has the entry'
   const lock = JSON.parse(read('package-lock.json'))
   assert.equal(lock.version, v)
   assert.equal(lock.packages[''].version, v)
-  assert.match(read('CHANGELOG.md'), new RegExp('## \\[?v?' + v.replace(/\./g, '\\.')))
+  // Plain text search, so the version needs no escaping for a pattern.
+  assert.ok(read('CHANGELOG.md').includes('## ' + v + ' '), 'changelog entry for ' + v)
 })
